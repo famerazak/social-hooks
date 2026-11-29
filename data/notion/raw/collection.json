@@ -815,7 +815,7 @@
         "value": {
           "value": {
             "id": "42672a07-7ac7-807b-bd25-c58c34e8d792",
-            "version": 128,
+            "version": 152,
             "type": "page",
             "properties": {
               "BcI_": [
@@ -881,10 +881,10 @@
               ],
               "title": [
                 [
-                  "\n1. "
+                  "\nThe "
                 ],
                 [
-                  " One of the hardest parts about ____[what your audience is experiencing]",
+                  "hardest part about ____[what your audience is experiencing]",
                   [
                     [
                       "b"
@@ -894,15 +894,16 @@
               ]
             },
             "format": {
-              "social_media_image_preview_url": "attachment:d4afff10-f33c-4c6e-abc8-ae81d5db8c97:SocialMediaPreviewImage.png"
+              "social_media_image_preview_url": "attachment:32453de2-3ec0-4754-ac35-cbbc4ac91e00:SocialMediaPreviewImage.png"
             },
             "created_time": 1795880842884,
-            "last_edited_time": 1795880999652,
+            "last_edited_time": 1795961888228,
             "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
             "parent_table": "collection",
             "alive": true,
             "file_ids": [
-              "d4afff10-f33c-4c6e-abc8-ae81d5db8c97"
+              "d4afff10-f33c-4c6e-abc8-ae81d5db8c97",
+              "32453de2-3ec0-4754-ac35-cbbc4ac91e00"
             ],
             "created_by_table": "notion_user",
             "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
@@ -930,8 +931,33 @@
                             1
                           ],
                           "o": "start",
+                          "l": 1,
+                          "c": "\n"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "PJFiEnW3RPKN",
+                            78
+                          ],
+                          "o": [
+                            "PJFiEnW3RPKN",
+                            1
+                          ],
                           "l": 4,
-                          "c": "\n1. "
+                          "c": "The "
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "PJFiEnW3RPKN",
+                            2
+                          ],
+                          "o": [
+                            "PJFiEnW3RPKN",
+                            1
+                          ],
+                          "l": -3
                         },
                         {
                           "t": "t",
@@ -943,8 +969,7 @@
                             "PJFiEnW3RPKN",
                             4
                           ],
-                          "l": 72,
-                          "c": " One of the hardest parts about ____[what your audience is experiencing]",
+                          "l": -12,
                           "b": [
                             {
                               "t": "a",
@@ -972,6 +997,44 @@
                           ]
                         },
                         {
+                          "t": "t",
+                          "i": [
+                            "PJFiEnW3RPKN",
+                            17
+                          ],
+                          "o": [
+                            "PJFiEnW3RPKN",
+                            16
+                          ],
+                          "l": 12,
+                          "c": "hardest part"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "PJFiEnW3RPKN",
+                            29
+                          ],
+                          "o": [
+                            "PJFiEnW3RPKN",
+                            28
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "PJFiEnW3RPKN",
+                            30
+                          ],
+                          "o": [
+                            "PJFiEnW3RPKN",
+                            29
+                          ],
+                          "l": 47,
+                          "c": " about ____[what your audience is experiencing]"
+                        },
+                        {
                           "t": "e",
                           "b": []
                         }
@@ -992,7 +1055,7 @@
         "value": {
           "value": {
             "id": "42672a07-7ac7-8071-955b-eb68646a479d",
-            "version": 566,
+            "version": 578,
             "type": "page",
             "properties": {
               "BcI_": [
@@ -1047,10 +1110,10 @@
               ],
               "title": [
                 [
-                  "\n1. "
+                  "\n"
                 ],
                 [
-                  " Not gatekeeping how I ____[achieved desired result]",
+                  "Not gatekeeping how I ____[achieved desired result]",
                   [
                     [
                       "b"
@@ -1060,15 +1123,16 @@
               ]
             },
             "format": {
-              "social_media_image_preview_url": "attachment:fce1c4de-86e5-4182-87a9-ffdbb9848d8e:SocialMediaPreviewImage.png"
+              "social_media_image_preview_url": "attachment:2431076f-5cfe-4323-aece-8ab434afd5c4:SocialMediaPreviewImage.png"
             },
             "created_time": 1795880691483,
-            "last_edited_time": 1795880829945,
+            "last_edited_time": 1795961898193,
             "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
             "parent_table": "collection",
             "alive": true,
             "file_ids": [
-              "fce1c4de-86e5-4182-87a9-ffdbb9848d8e"
+              "fce1c4de-86e5-4182-87a9-ffdbb9848d8e",
+              "2431076f-5cfe-4323-aece-8ab434afd5c4"
             ],
             "created_by_table": "notion_user",
             "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
@@ -1096,8 +1160,20 @@
                             1
                           ],
                           "o": "start",
-                          "l": 4,
-                          "c": "\n1. "
+                          "l": 1,
+                          "c": "\n"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "PJFiEnW3RPKN",
+                            2
+                          ],
+                          "o": [
+                            "PJFiEnW3RPKN",
+                            1
+                          ],
+                          "l": -3
                         },
                         {
                           "t": "t",
@@ -1109,8 +1185,7 @@
                             "PJFiEnW3RPKN",
                             4
                           ],
-                          "l": 52,
-                          "c": " Not gatekeeping how I ____[achieved desired result]",
+                          "l": -1,
                           "b": [
                             {
                               "t": "a",
@@ -1136,6 +1211,19 @@
                               ]
                             }
                           ]
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "PJFiEnW3RPKN",
+                            6
+                          ],
+                          "o": [
+                            "PJFiEnW3RPKN",
+                            5
+                          ],
+                          "l": 51,
+                          "c": "Not gatekeeping how I ____[achieved desired result]"
                         },
                         {
                           "t": "e",
@@ -70483,5 +70571,5 @@
       "collectionQuerier"
     ]
   },
-  "lastUpdatedAtMs": 1795881129792
+  "lastUpdatedAtMs": 1795961898683
 }

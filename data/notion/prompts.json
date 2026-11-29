@@ -153,10 +153,10 @@
     "Content Pillar": "Feel",
     "Best For": "Service-Providers",
     "Notes": "This is a great talking-head reel prompt for transformation niches like life, midlife, career, business, and health and fitness coaching. The hook: You share the hardest part of something your audience is going through, the part they feel but rarely, if ever, have say out loud.\n\nWhen you name what your audience is quietly thinking, they feel seen and heard. They'll think, \"It's like he/she's in my head\" and \"He/she gets me.\" That feeling of being understood earns trust and attention, and it makes them want to keep listening.",
-    "Content Prompt": "\n1.  One of the hardest parts about ____[what your audience is experiencing]",
+    "Content Prompt": "\nThe hardest part about ____[what your audience is experiencing]",
     "body": "",
     "created_time": 1795880842884,
-    "last_edited_time": 1795880999652,
+    "last_edited_time": 1795961888228,
     "properties_raw": {
       "BcI_": [
         [
@@ -221,10 +221,10 @@
       ],
       "title": [
         [
-          "\n1. "
+          "\nThe "
         ],
         [
-          " One of the hardest parts about ____[what your audience is experiencing]",
+          "hardest part about ____[what your audience is experiencing]",
           [
             [
               "b"
@@ -245,10 +245,10 @@
     "Content Pillar": "Learn",
     "Best For": "Universal",
     "Notes": "This is good LEARN content, where you are sharing how you achieved something that your audience desires.  Your audience doesn’t just want information (they can get that from AI), they want to hear how YOU did it, and what your personal take on it is.  I recommend that you add an identifier where possible, see examples below.  And, as always, show and tell, where possible - meaning the images should match the content on each slide when you can. ",
-    "Content Prompt": "\n1.  Not gatekeeping how I ____[achieved desired result]",
+    "Content Prompt": "\nNot gatekeeping how I ____[achieved desired result]",
     "body": "",
     "created_time": 1795880691483,
-    "last_edited_time": 1795880829945,
+    "last_edited_time": 1795961898193,
     "properties_raw": {
       "BcI_": [
         [
@@ -302,10 +302,10 @@
       ],
       "title": [
         [
-          "\n1. "
+          "\n"
         ],
         [
-          " Not gatekeeping how I ____[achieved desired result]",
+          "Not gatekeeping how I ____[achieved desired result]",
           [
             [
               "b"
