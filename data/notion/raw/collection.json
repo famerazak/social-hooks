@@ -8,6 +8,15 @@
           "42072a07-7ac7-8041-b594-dc88f5688e27",
           "42672a07-7ac7-8000-9144-f3773226c56e",
           "42672a07-7ac7-80e1-a85e-d767fbb05457",
+          "42e72a07-7ac7-807e-b866-fde616f0eba1",
+          "42e72a07-7ac7-80ba-b3a6-c0ea306e2aa0",
+          "42e72a07-7ac7-807f-88d9-dd9a335f6297",
+          "42e72a07-7ac7-80f1-88b2-c96f4740f06f",
+          "42e72a07-7ac7-8013-ae28-d72a29b0775f",
+          "42e72a07-7ac7-800a-983a-ef49628133af",
+          "42e72a07-7ac7-80a8-909c-fa7253ba9adc",
+          "42e72a07-7ac7-8038-b7cd-c0fc0b7bb13c",
+          "42e72a07-7ac7-80c7-a058-feda392aa0ec",
           "42672a07-7ac7-800f-a153-f52f296fc21a",
           "42672a07-7ac7-807b-bd25-c58c34e8d792",
           "42672a07-7ac7-8071-955b-eb68646a479d",
@@ -393,12 +402,13 @@
           "31372a07-7ac7-8153-9c5d-c17eee17338d",
           "31372a07-7ac7-81da-9530-e7300604e596",
           "31372a07-7ac7-814f-b9fe-de716b73bcc6",
-          "31372a07-7ac7-813b-bb32-c6f0778bcc02"
+          "31372a07-7ac7-813b-bb32-c6f0778bcc02",
+          "42e72a07-7ac7-803e-aa09-d9601b9b5ee6"
         ],
         "hasMore": false
       }
     },
-    "sizeHint": 389,
+    "sizeHint": 399,
     "rowCountStatus": "under"
   },
   "recordMap": {
@@ -603,6 +613,1726 @@
                       "i": [
                         {
                           "t": "s"
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "42e72a07-7ac7-807e-b866-fde616f0eba1": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "42e72a07-7ac7-807e-b866-fde616f0eba1",
+            "version": 3,
+            "type": "page",
+            "created_time": 1796581329667,
+            "last_edited_time": 1796581329677,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "JteQfwcQ-pNn8naltH6Now,\"start\",\"end\"",
+                "n": {
+                  "JteQfwcQ-pNn8naltH6Now,\"start\",\"end\"": {
+                    "s": {
+                      "x": "JteQfwcQ-pNn8naltH6Now",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "42e72a07-7ac7-80ba-b3a6-c0ea306e2aa0": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "42e72a07-7ac7-80ba-b3a6-c0ea306e2aa0",
+            "version": 3,
+            "type": "page",
+            "created_time": 1796581329741,
+            "last_edited_time": 1796581329747,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "uT2CauBiAZ_h3Hc7i8I5gQ,\"start\",\"end\"",
+                "n": {
+                  "uT2CauBiAZ_h3Hc7i8I5gQ,\"start\",\"end\"": {
+                    "s": {
+                      "x": "uT2CauBiAZ_h3Hc7i8I5gQ",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "42e72a07-7ac7-807f-88d9-dd9a335f6297": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "42e72a07-7ac7-807f-88d9-dd9a335f6297",
+            "version": 1425,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "Nobody talks about the shift that comes in your 40s when you stop shrinking yourself to keep everyone else comfortable.\nYou just want to say what you mean, wear what makes you feel good, rest without explaining yourself and spend your time with people who feel like home.\n\nNobody talks about the personality change that comes when you stop drinking.\nYou just want to wake up clear, remember your nights, be fully there for your people and leave anywhere the second it stops feeling good."
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reels/Dd7od3wIPNy/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/Dd7od3wIPNy/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-07"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Feel"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This is identity content where you are calling in your target audience by speaking to either what they’re thinking but not saying aloud, or speaking to their desired state. When you can name their internal state or their desires in a such a specific way that they feel seen and heard, they watch, they engage, they follow, and they want to be a part of your world because they feel connected. "
+                ]
+              ],
+              "title": [
+                [
+                  "Nobody talks about…"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:b2b8dcf1-d32d-44fe-bbb3-cb48efb9d508:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1796584935754,
+            "last_edited_time": 1796585290770,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "b2b8dcf1-d32d-44fe-bbb3-cb48efb9d508"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "153421Ix78nTK9Qj_pDeIg,\"start\",\"end\"",
+                "n": {
+                  "153421Ix78nTK9Qj_pDeIg,\"start\",\"end\"": {
+                    "s": {
+                      "x": "153421Ix78nTK9Qj_pDeIg",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 1,
+                          "c": "N"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            3
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            1
+                          ],
+                          "l": 4,
+                          "c": "obod"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            9
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            6
+                          ],
+                          "l": 13,
+                          "c": "y talks about"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            25
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            21
+                          ],
+                          "l": 1,
+                          "c": "…"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            22
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            21
+                          ],
+                          "l": -3
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            7
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            6
+                          ],
+                          "l": -2
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            2
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            1
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "42e72a07-7ac7-80f1-88b2-c96f4740f06f": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "42e72a07-7ac7-80f1-88b2-c96f4740f06f",
+            "version": 2094,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "  • "
+                ],
+                [
+                  "https://www.instagram.com/p/DccTyzMqxAW/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DccTyzMqxAW/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/p/Df8OMztODx1/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/Df8OMztODx1/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/p/DgaZeteR7lK/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DgaZeteR7lK/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/p/Dd9MAaNucKW/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/Dd9MAaNucKW/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/p/DXHbW7UjJmT/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DXHbW7UjJmT/"
+                    ]
+                  ]
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reels/DffKHOcCcc7/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/DffKHOcCcc7/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-07"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Learn"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal,Creatives"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This is a classic IG hook that has worked over and over again for years. It’s so simple and so effective.  The key is to show and tell whatever it is that you are sharing.  This works well for sharing recipes, craft ideas, design ideas, landscaping, styling, makeup, photography, art, any niche where you can show a process for achieving something.  You start the reel with, “Did you know…” then you proceed to share your process, then you end with, “you’ll have the most_____[tasty, divine, calm, organized, etc.) ___ (end result/product).” Notice the short clips and changing angles keep the viewer visually engaged. "
+                ]
+              ],
+              "title": [
+                [
+                  "Did you know that if you…"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:772ea2d7-da70-4ce0-adeb-9623aa85c1ba:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1796583515600,
+            "last_edited_time": 1796584733378,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "2a1373ce-c9ae-482e-a587-c012a8531239",
+              "772ea2d7-da70-4ce0-adeb-9623aa85c1ba"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "yaTQVhCMTyFBQK8YOEQACw,\"start\",\"end\"",
+                "n": {
+                  "yaTQVhCMTyFBQK8YOEQACw,\"start\",\"end\"": {
+                    "s": {
+                      "x": "yaTQVhCMTyFBQK8YOEQACw",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 8,
+                          "c": "Did you "
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            10
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            8
+                          ],
+                          "l": 16,
+                          "c": "know that if you"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            30
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            25
+                          ],
+                          "l": 1,
+                          "c": "…"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            27
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            25
+                          ],
+                          "l": -3
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            26
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            25
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            9
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            8
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "42e72a07-7ac7-8013-ae28-d72a29b0775f": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "42e72a07-7ac7-8013-ae28-d72a29b0775f",
+            "version": 1201,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "  • "
+                ],
+                [
+                  "https://www.instagram.com/reel/DfWHfiTSeQI/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reel/DfWHfiTSeQI/"
+                    ]
+                  ]
+                ],
+                [
+                  " \n  • "
+                ],
+                [
+                  "https://www.instagram.com/reel/DfYqtfvBuzX/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reel/DfYqtfvBuzX/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/reel/DggL-pSOSO3/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reel/DggL-pSOSO3/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/reel/DfW411-IT6q/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reel/DfW411-IT6q/"
+                    ]
+                  ]
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reels/DeNLpaasg9F/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/DeNLpaasg9F/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-07"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Feel"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal,Creatives"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This is a reel where the visuals do the talking.  You are sharing four quick clips (that match the beat of the music), then another set of clips that are slightly longer.  You will see that the example shows Mon-Fri clips in the second half of the reel, which could work for some niches, but you could change this to fit your message.  \n\nUse this audio: "
+                ],
+                [
+                  "https://www.instagram.com/reels/audio/920057103169185/?e=cafa1924-81cd-4bf8-92e4-e176de87741c&g=5",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/audio/920057103169185/?e=cafa1924-81cd-4bf8-92e4-e176de87741c&g=5"
+                    ]
+                  ]
+                ]
+              ],
+              "title": [
+                [
+                  "Uno, dos, tres, quatro"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:e6163afe-559e-4c9a-af62-16325979a6bc:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1796583088947,
+            "last_edited_time": 1796583457640,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "e6163afe-559e-4c9a-af62-16325979a6bc"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "QT1dmm1Q7p13dRx1mbn9XQ,\"start\",\"end\"",
+                "n": {
+                  "QT1dmm1Q7p13dRx1mbn9XQ,\"start\",\"end\"": {
+                    "s": {
+                      "x": "QT1dmm1Q7p13dRx1mbn9XQ",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 8,
+                          "c": "Uno, dos"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            10
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            8
+                          ],
+                          "l": 14,
+                          "c": ", tres, quatro"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            9
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            8
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "42e72a07-7ac7-800a-983a-ef49628133af": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "42e72a07-7ac7-800a-983a-ef49628133af",
+            "version": 2278,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "Things I do at the end of every week so my ADHD brain doesn’t start Monday in chaos\n\nThings I do at the end of every day so my doesn’t carry the whole day into bed\n\nThings we do every week so our marriage (of 20 years) doesn’t slip into roommate status\n"
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reels/DfMxnoFMIrZ/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/DfMxnoFMIrZ/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-07"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Learn"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "Here you are naming a fear that most people have, which is that time is slipping without making the changes or progress that they desire.  Consider what your audience worries about and say it the way they’d say it (as opposed to industry jargon).  Then you deliver the details in the caption.  This works best for niches where you are helping your audience with a transformation or making progressing toward a goal or desired state."
+                ]
+              ],
+              "title": [
+                [
+                  "Things I do ___[at a certain time] so that ___ [thing your audience is afraid of] doesn’t happen"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:2644daba-0438-4b6a-a5ef-77f78f365aa5:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1796582601815,
+            "last_edited_time": 1796583015551,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "594bfac3-833c-4b27-9458-989f4fe99633",
+              "2644daba-0438-4b6a-a5ef-77f78f365aa5"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "F5B3tey11TqwNbV-_Y9ADg,\"start\",\"end\"",
+                "n": {
+                  "F5B3tey11TqwNbV-_Y9ADg,\"start\",\"end\"": {
+                    "s": {
+                      "x": "F5B3tey11TqwNbV-_Y9ADg",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 21,
+                          "c": "Things I do ___[at a "
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            24
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            21
+                          ],
+                          "l": 21,
+                          "c": "certain time] so that"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            98
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            44
+                          ],
+                          "l": 12,
+                          "c": " ___ [thing "
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            114
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            109
+                          ],
+                          "l": 28,
+                          "c": "your audience is afraid of] "
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            110
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            109
+                          ],
+                          "l": -4
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            45
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            44
+                          ],
+                          "l": -35
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            80
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            79
+                          ],
+                          "l": 5,
+                          "c": "doesn"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            86
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            84
+                          ],
+                          "l": 3,
+                          "c": "’t "
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            92
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            88
+                          ],
+                          "l": 6,
+                          "c": "happen"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            89
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            88
+                          ],
+                          "l": -3
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            85
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            84
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            22
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            21
+                          ],
+                          "l": -2
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "42e72a07-7ac7-80a8-909c-fa7253ba9adc": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "42e72a07-7ac7-80a8-909c-fa7253ba9adc",
+            "version": 2207,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "Things new moms are told are a normal part of postpartum that are honestly kinda wild\n\nThings I thought everyone did until my ADHD diagnosis, and now realize they’re actually kind of wild \n\nThings the fitness industry convinced us were normal, that are honestly wild\n\n"
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/p/DgF-ZVrmqlq/?utm_source=ig_embed&ig_rid=AbF3seOUK0eLssOIszqJuMs&img_index=1",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DgF-ZVrmqlq/?utm_source=ig_embed&ig_rid=AbF3seOUK0eLssOIszqJuMs&img_index=1"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-07"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Carousel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Feel,Shift"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This is identity content where your target audience immediately sees themselves in your message.  You are listing specific things in your field/niche/role that have been normalized but are in no way normal.  The objective here is to call in your target audience and connect with them, also known as “nurturing” content.  Notice how she ends the carousel with a question, which gets the conversation (and engagement) going. "
+                ]
+              ],
+              "title": [
+                [
+                  "Things that are considered “normal” but are actually kind of wild"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:55add643-60c1-4d13-a2b7-81fada368ab8:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1796581822740,
+            "last_edited_time": 1796582538481,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "444093a8-b937-4c3c-a07a-ecddd6755340",
+              "2ff4793b-c2d2-4bca-9d1f-8b60e3e9a9fb",
+              "55add643-60c1-4d13-a2b7-81fada368ab8"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "NvriJqMxz1DwgWiv361ecQ,\"start\",\"end\"",
+                "n": {
+                  "NvriJqMxz1DwgWiv361ecQ,\"start\",\"end\"": {
+                    "s": {
+                      "x": "NvriJqMxz1DwgWiv361ecQ",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 12,
+                          "c": "Things that "
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            53
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            12
+                          ],
+                          "l": 14,
+                          "c": "are considered"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            69
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            66
+                          ],
+                          "l": 8,
+                          "c": " “normal"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            78
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            76
+                          ],
+                          "l": 31,
+                          "c": "” but are actually kind of wild"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            77
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            76
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            67
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            66
+                          ],
+                          "l": -2
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            13
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            12
+                          ],
+                          "l": -3
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            18
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            15
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            20
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            18
+                          ],
+                          "l": -13
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            36
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            32
+                          ],
+                          "l": -4
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            50
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            39
+                          ],
+                          "l": -3
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            40
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            39
+                          ],
+                          "l": -10
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            33
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            32
+                          ],
+                          "l": -3
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            19
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            18
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            17
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            15
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            16
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            15
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "42e72a07-7ac7-8038-b7cd-c0fc0b7bb13c": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "42e72a07-7ac7-8038-b7cd-c0fc0b7bb13c",
+            "version": 1735,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "  • "
+                ],
+                [
+                  "https://www.instagram.com/p/DgeCqM5J_TW/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DgeCqM5J_TW/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/p/Dgbmu-MxEFA/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/Dgbmu-MxEFA/"
+                    ]
+                  ]
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/p/Dgb8OBmALrJ/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/Dgb8OBmALrJ/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-07"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Feel"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "in December you will begin to see a lot of content that is gearing up to the end of the year and new years. This reel is an example of new years message that is focused on identity.  The key here is to list the habits or narratives or patterns that you (and your target audience) are leaving behind at the end of this year in order to become what you/they desire in the coming year.  Content performs really well when your target audience sees themselves in the message and identifies strongly with it.  "
+                ]
+              ],
+              "title": [
+                [
+                  "# things I’m not bringing into 2027"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:71bdeac3-78ee-4995-99eb-ce5b66df069e:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1796581333668,
+            "last_edited_time": 1796581796273,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "71bdeac3-78ee-4995-99eb-ce5b66df069e"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "TmBRGqOGGrYZuJFOpJBA_A,\"start\",\"end\"",
+                "n": {
+                  "TmBRGqOGGrYZuJFOpJBA_A,\"start\",\"end\"": {
+                    "s": {
+                      "x": "TmBRGqOGGrYZuJFOpJBA_A",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 10,
+                          "c": "# things I"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            12
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            10
+                          ],
+                          "l": 25,
+                          "c": "’m not bringing into 2027"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            11
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            10
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "42e72a07-7ac7-80c7-a058-feda392aa0ec": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "42e72a07-7ac7-80c7-a058-feda392aa0ec",
+            "version": 1695,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "  • "
+                ],
+                [
+                  "https://www.instagram.com/p/DgaHVFSS5Qo/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DgaHVFSS5Qo/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/p/DgX_BPCsHB1/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DgX_BPCsHB1/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/p/DgX-G31uob8/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DgX-G31uob8/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/p/Df3rFadvR1_/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/Df3rFadvR1_/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/p/DgddkRZqd13/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DgddkRZqd13/"
+                    ]
+                  ]
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/p/DgTbQ0SoZBE/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DgTbQ0SoZBE/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-07"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Feel"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "It’s timely to create content that aligns with the holidays (of course if you and your audience celebrate them), so here is a simple hook where are asking santa to give you something super specific. They key is to describe something that your target audience also desires and is overly-specific. This is a trend that started on a TikTok a few years back, and continues to be popular on both TikTok and IG during the holidays.  "
+                ]
+              ],
+              "title": [
+                [
+                  "Santa baby, slip a ____ under the tree for me"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:6b6856f7-1004-45fd-ad78-94adb2de0aed:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1796580224862,
+            "last_edited_time": 1796580727828,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "4a33891c-1632-438b-9da4-97c0388e7759",
+              "c97b9a7e-d87e-4188-ae43-7b78dc8a4f1b",
+              "6b6856f7-1004-45fd-ad78-94adb2de0aed"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "5vgQfXrrquPA0hablBKqAA,\"start\",\"end\"",
+                "n": {
+                  "5vgQfXrrquPA0hablBKqAA,\"start\",\"end\"": {
+                    "s": {
+                      "x": "5vgQfXrrquPA0hablBKqAA",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            8
+                          ],
+                          "o": "start",
+                          "l": 10,
+                          "c": "Santa baby"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            23
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            17
+                          ],
+                          "l": 24,
+                          "c": ", slip a ____ under the "
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            52
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            46
+                          ],
+                          "l": 11,
+                          "c": "tree for me"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            47
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            46
+                          ],
+                          "l": -5
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            18
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            17
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            22
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            18
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            19
+                          ],
+                          "o": [
+                            "RwfVUaQ-gTuY",
+                            18
+                          ],
+                          "l": -3
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            4
+                          ],
+                          "o": "start",
+                          "l": -4
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "RwfVUaQ-gTuY",
+                            1
+                          ],
+                          "o": "start",
+                          "l": -3
                         },
                         {
                           "t": "e"
@@ -69863,6 +71593,52 @@
           },
           "role": "reader"
         }
+      },
+      "42e72a07-7ac7-803e-aa09-d9601b9b5ee6": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "42e72a07-7ac7-803e-aa09-d9601b9b5ee6",
+            "version": 3,
+            "type": "page",
+            "created_time": 1796584925493,
+            "last_edited_time": 1796584925504,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "BMUxlr13OBJwNYaIpBbyUg,\"start\",\"end\"",
+                "n": {
+                  "BMUxlr13OBJwNYaIpBbyUg,\"start\",\"end\"": {
+                    "s": {
+                      "x": "BMUxlr13OBJwNYaIpBbyUg",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
       }
     },
     "collection": {
@@ -69871,7 +71647,7 @@
         "value": {
           "value": {
             "id": "31372a07-7ac7-81a2-a762-000b87e52b41",
-            "version": 39,
+            "version": 41,
             "name": [
               [
                 "IG Growth Club - Content Prompts"
@@ -70117,11 +71893,11 @@
                 },
                 {
                   "visible": false,
-                  "property": "LR:i"
+                  "property": "hJCm"
                 },
                 {
                   "visible": false,
-                  "property": "hJCm"
+                  "property": "LR:i"
                 },
                 {
                   "visible": false,
@@ -70150,7 +71926,7 @@
             "migrated": true,
             "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
             "created_time": 1772130839453,
-            "last_edited_time": 1795375784697,
+            "last_edited_time": 1796584729811,
             "created_by_table": "notion_user",
             "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
             "last_edited_by_table": "notion_user",
@@ -70167,6 +71943,9 @@
     "31372a07-7ac7-81a2-a762-000b87e52b41"
   ],
   "allBlockIds": [
+    "42e72a07-7ac7-803e-aa09-d9601b9b5ee6",
+    "42e72a07-7ac7-80ba-b3a6-c0ea306e2aa0",
+    "42e72a07-7ac7-807e-b866-fde616f0eba1",
     "42672a07-7ac7-80e1-a85e-d767fbb05457",
     "42672a07-7ac7-8000-9144-f3773226c56e",
     "42072a07-7ac7-8041-b594-dc88f5688e27",
@@ -70340,6 +72119,13 @@
     "31372a07-7ac7-8153-9c5d-c17eee17338d",
     "31372a07-7ac7-81f9-9674-f878ecbc3ff4",
     "31372a07-7ac7-81ff-91fd-c9cbd1e7e1fd",
+    "42e72a07-7ac7-807f-88d9-dd9a335f6297",
+    "42e72a07-7ac7-80f1-88b2-c96f4740f06f",
+    "42e72a07-7ac7-8013-ae28-d72a29b0775f",
+    "42e72a07-7ac7-800a-983a-ef49628133af",
+    "42e72a07-7ac7-80a8-909c-fa7253ba9adc",
+    "42e72a07-7ac7-8038-b7cd-c0fc0b7bb13c",
+    "42e72a07-7ac7-80c7-a058-feda392aa0ec",
     "42672a07-7ac7-800f-a153-f52f296fc21a",
     "42672a07-7ac7-8071-955b-eb68646a479d",
     "42672a07-7ac7-80ba-8378-ec50b735806a",
@@ -70571,5 +72357,5 @@
       "collectionQuerier"
     ]
   },
-  "lastUpdatedAtMs": 1795961898683
+  "lastUpdatedAtMs": 1796585291704
 }

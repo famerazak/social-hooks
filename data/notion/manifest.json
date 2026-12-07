@@ -2,10 +2,10 @@
   "title": "IG Growth Club - Content Prompts",
   "description": "Welcome to your master list of IG content ideas (for Reels and Carousels). Each prompt is organized by Content Pillar with real examples to inspire you and help you create content with strategy and purpose.",
   "source_url": "https://workable-fedora-9e0.notion.site/31372a077ac78186b6fcfb89ffa02db8?v=31372a077ac7810398bb000ca2522c4b",
-  "retrieved_at": "2026-11-29T16:13:47.414171+00:00",
-  "current_query_count": 389,
-  "saved_view_reference_count": 453,
-  "exported_count": 389,
+  "retrieved_at": "2026-12-07T20:44:26.758227+00:00",
+  "current_query_count": 399,
+  "saved_view_reference_count": 464,
+  "exported_count": 399,
   "entries_with_body": 5,
   "missing_content_blocks": [],
   "request_errors": {},
@@ -48,6 +48,7 @@
     "41272a07-7ac7-8054-b7a9-fb6c49d04e97",
     "41272a07-7ac7-801d-980d-f864741efee4",
     "41972a07-7ac7-80b3-bdea-f87047e884c7",
+    "42e72a07-7ac7-8011-bc6c-e49c6347177a",
     "3bc72a07-7ac7-805e-b97e-cff5bd34b7bb",
     "3b772a07-7ac7-806a-a609-d2e703d240b4",
     "39b72a07-7ac7-805d-a7c2-c056ec8e60b7",
@@ -77,21 +78,32 @@
   ],
   "scope": "Public database properties and accessible descendant blocks. External Instagram content and binary attachments are not downloaded. Raw endpoint responses preserve rich text and metadata.",
   "files": {
-    "prompts.json": "77f42ed08cfae8f2de5e7d47c9fed4472f13380731bc7c19611697909b3413b7",
-    "prompts.sqlite3": "30dda0898a8d8b579bdca9b074dec83620b7e1391fdc95019817ce0a3f04f897",
-    "prompts.csv": "a9f36b4ec9de251b738eaea6803059da841e56e4d42ca6b090e1676cec751295",
+    "prompts.json": "e21c489e09ee63a6b67555956a9ebbfa56bf9a814fed6fa6f543f7a6b6d5cdc8",
+    "prompts.sqlite3": "f54b6c71347d718ecf78a2584c336838a8e2887b3f90caebfc7113385ad13cf5",
+    "prompts.csv": "b106d740e8e9cbaf3125c231d1a1975803cd67457e8633ad4727d1764eb607b3",
     "README.md": "e324810f0e29c37cce89fddf5e29cba2fe73154c08ae7cdc04de5d5d90630032"
   },
   "changes": {
-    "added": [],
+    "added": [
+      "42e72a07-7ac7-800a-983a-ef49628133af",
+      "42e72a07-7ac7-8013-ae28-d72a29b0775f",
+      "42e72a07-7ac7-8038-b7cd-c0fc0b7bb13c",
+      "42e72a07-7ac7-803e-aa09-d9601b9b5ee6",
+      "42e72a07-7ac7-807e-b866-fde616f0eba1",
+      "42e72a07-7ac7-807f-88d9-dd9a335f6297",
+      "42e72a07-7ac7-80a8-909c-fa7253ba9adc",
+      "42e72a07-7ac7-80ba-b3a6-c0ea306e2aa0",
+      "42e72a07-7ac7-80c7-a058-feda392aa0ec",
+      "42e72a07-7ac7-80f1-88b2-c96f4740f06f"
+    ],
     "removed": [],
-    "updated": [
-      "42672a07-7ac7-8071-955b-eb68646a479d",
-      "42672a07-7ac7-807b-bd25-c58c34e8d792"
-    ]
+    "updated": []
   },
   "untitled_record_ids": [
     "42672a07-7ac7-8000-9144-f3773226c56e",
-    "42672a07-7ac7-80e1-a85e-d767fbb05457"
+    "42672a07-7ac7-80e1-a85e-d767fbb05457",
+    "42e72a07-7ac7-807e-b866-fde616f0eba1",
+    "42e72a07-7ac7-80ba-b3a6-c0ea306e2aa0",
+    "42e72a07-7ac7-803e-aa09-d9601b9b5ee6"
   ]
 }
