@@ -2,10 +2,10 @@
   "title": "IG Growth Club - Content Prompts",
   "description": "Welcome to your master list of IG content ideas (for Reels and Carousels). Each prompt is organized by Content Pillar with real examples to inspire you and help you create content with strategy and purpose.",
   "source_url": "https://workable-fedora-9e0.notion.site/31372a077ac78186b6fcfb89ffa02db8?v=31372a077ac7810398bb000ca2522c4b",
-  "retrieved_at": "2026-12-07T20:44:26.758227+00:00",
-  "current_query_count": 399,
-  "saved_view_reference_count": 464,
-  "exported_count": 399,
+  "retrieved_at": "2026-12-13T22:49:34.808125+00:00",
+  "current_query_count": 407,
+  "saved_view_reference_count": 473,
+  "exported_count": 407,
   "entries_with_body": 5,
   "missing_content_blocks": [],
   "request_errors": {},
@@ -49,6 +49,7 @@
     "41272a07-7ac7-801d-980d-f864741efee4",
     "41972a07-7ac7-80b3-bdea-f87047e884c7",
     "42e72a07-7ac7-8011-bc6c-e49c6347177a",
+    "43572a07-7ac7-8067-ab50-caaf84169c3b",
     "3bc72a07-7ac7-805e-b97e-cff5bd34b7bb",
     "3b772a07-7ac7-806a-a609-d2e703d240b4",
     "39b72a07-7ac7-805d-a7c2-c056ec8e60b7",
@@ -78,23 +79,21 @@
   ],
   "scope": "Public database properties and accessible descendant blocks. External Instagram content and binary attachments are not downloaded. Raw endpoint responses preserve rich text and metadata.",
   "files": {
-    "prompts.json": "e21c489e09ee63a6b67555956a9ebbfa56bf9a814fed6fa6f543f7a6b6d5cdc8",
-    "prompts.sqlite3": "f54b6c71347d718ecf78a2584c336838a8e2887b3f90caebfc7113385ad13cf5",
-    "prompts.csv": "b106d740e8e9cbaf3125c231d1a1975803cd67457e8633ad4727d1764eb607b3",
+    "prompts.json": "61e2303517b25f761d1d48e24083c8dd27a0d81b4939c0a04515e9cffd1d7e03",
+    "prompts.sqlite3": "3a93a7a3603383344cc41e1b491c53ce81aaf22c1dc7a6f8e131288adc1f6109",
+    "prompts.csv": "41be53843feb605d94bdc25a3708cb9df56fd3d499d85c1e0ca05be99c213cd9",
     "README.md": "e324810f0e29c37cce89fddf5e29cba2fe73154c08ae7cdc04de5d5d90630032"
   },
   "changes": {
     "added": [
-      "42e72a07-7ac7-800a-983a-ef49628133af",
-      "42e72a07-7ac7-8013-ae28-d72a29b0775f",
-      "42e72a07-7ac7-8038-b7cd-c0fc0b7bb13c",
-      "42e72a07-7ac7-803e-aa09-d9601b9b5ee6",
-      "42e72a07-7ac7-807e-b866-fde616f0eba1",
-      "42e72a07-7ac7-807f-88d9-dd9a335f6297",
-      "42e72a07-7ac7-80a8-909c-fa7253ba9adc",
-      "42e72a07-7ac7-80ba-b3a6-c0ea306e2aa0",
-      "42e72a07-7ac7-80c7-a058-feda392aa0ec",
-      "42e72a07-7ac7-80f1-88b2-c96f4740f06f"
+      "43572a07-7ac7-8014-86a9-c4c17a8684f3",
+      "43572a07-7ac7-8053-86c8-fa28edaf33d9",
+      "43572a07-7ac7-8061-b6ef-e60b9d6bc345",
+      "43572a07-7ac7-806a-97c7-dd714b160ff9",
+      "43572a07-7ac7-8095-8bef-dc80ab8b003c",
+      "43572a07-7ac7-80b8-8624-f9cff4cfd1a6",
+      "43572a07-7ac7-80ca-b8f0-cde66e23601f",
+      "43572a07-7ac7-80db-a00e-e00ed3054bdc"
     ],
     "removed": [],
     "updated": []
@@ -104,6 +103,7 @@
     "42672a07-7ac7-80e1-a85e-d767fbb05457",
     "42e72a07-7ac7-807e-b866-fde616f0eba1",
     "42e72a07-7ac7-80ba-b3a6-c0ea306e2aa0",
+    "43572a07-7ac7-80db-a00e-e00ed3054bdc",
     "42e72a07-7ac7-803e-aa09-d9601b9b5ee6"
   ]
 }

@@ -10,6 +10,14 @@
           "42672a07-7ac7-80e1-a85e-d767fbb05457",
           "42e72a07-7ac7-807e-b866-fde616f0eba1",
           "42e72a07-7ac7-80ba-b3a6-c0ea306e2aa0",
+          "43572a07-7ac7-80db-a00e-e00ed3054bdc",
+          "43572a07-7ac7-80b8-8624-f9cff4cfd1a6",
+          "43572a07-7ac7-8095-8bef-dc80ab8b003c",
+          "43572a07-7ac7-8061-b6ef-e60b9d6bc345",
+          "43572a07-7ac7-80ca-b8f0-cde66e23601f",
+          "43572a07-7ac7-806a-97c7-dd714b160ff9",
+          "43572a07-7ac7-8053-86c8-fa28edaf33d9",
+          "43572a07-7ac7-8014-86a9-c4c17a8684f3",
           "42e72a07-7ac7-807f-88d9-dd9a335f6297",
           "42e72a07-7ac7-80f1-88b2-c96f4740f06f",
           "42e72a07-7ac7-8013-ae28-d72a29b0775f",
@@ -408,7 +416,7 @@
         "hasMore": false
       }
     },
-    "sizeHint": 399,
+    "sizeHint": 407,
     "rowCountStatus": "under"
   },
   "recordMap": {
@@ -705,6 +713,1232 @@
                       "i": [
                         {
                           "t": "s"
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43572a07-7ac7-80db-a00e-e00ed3054bdc": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43572a07-7ac7-80db-a00e-e00ed3054bdc",
+            "version": 3,
+            "type": "page",
+            "created_time": 1797174331164,
+            "last_edited_time": 1797174331181,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "q-6ueJLXc6gA47rBRV0htQ,\"start\",\"end\"",
+                "n": {
+                  "q-6ueJLXc6gA47rBRV0htQ,\"start\",\"end\"": {
+                    "s": {
+                      "x": "q-6ueJLXc6gA47rBRV0htQ",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43572a07-7ac7-80b8-8624-f9cff4cfd1a6": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43572a07-7ac7-80b8-8624-f9cff4cfd1a6",
+            "version": 1836,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "We’re no longer exercising to lose weight.  We’re training to keep up with our future grandkids.  \n\nWe’re no longer chasing sales goals alone.  We’re building businesses that don’t need us 50 hours a week.  \n\nWe’re no longer buying pretty bins to store more shit.  We’re buying and keeping less so there’s less to manage. "
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reels/DgYDHofoXZX/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/DgYDHofoXZX/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-14"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Feel"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This is community content. Use \"we\" to name the old goal your audience is letting go of and the new one they're working toward, so it feels like a movement, or a community they belong to."
+                ]
+              ],
+              "title": [
+                [
+                  "We’re no longer ___. We’re working towards ___. "
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:0612664c-cace-4703-a9a7-0efca632968e:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797177370543,
+            "last_edited_time": 1797177851205,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "0612664c-cace-4703-a9a7-0efca632968e"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "Ey2erW-0R8Lhgt-7cnqMsw,\"start\",\"end\"",
+                "n": {
+                  "Ey2erW-0R8Lhgt-7cnqMsw,\"start\",\"end\"": {
+                    "s": {
+                      "x": "Ey2erW-0R8Lhgt-7cnqMsw",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 2,
+                          "c": "We"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            4
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            2
+                          ],
+                          "l": 21,
+                          "c": "’re no longer ___. We"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            38
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            24
+                          ],
+                          "l": 25,
+                          "c": "’re working towards ___. "
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            37
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            24
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            25
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            24
+                          ],
+                          "l": -12
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            3
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            2
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43572a07-7ac7-8095-8bef-dc80ab8b003c": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43572a07-7ac7-8095-8bef-dc80ab8b003c",
+            "version": 1784,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "Unfortunately I can confirm that these 5 things are extra hard at Christmas after a divorce when you have kids \n\nUnfortunately I can confirm that these 3 dating habits are why you keep attracting the wrong guys\n\nUnfortunately I can confirm that these 6 things are extra hard during your first sober Christmas \n\nUnfortunately I can confirm that these 5 “luxury” beauty products are a total waste of money"
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reels/DgiLXRdIECV/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/DgiLXRdIECV/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-14"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Feel"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This is a way to relate to your target audience based on lived experience.  Your message can be deeper and more emotional or it can be more light-hearted like a recommendation - see examples below.  This works well as a B-roll or could work well as a carousel.  "
+                ]
+              ],
+              "title": [
+                [
+                  "Unfortunately I can confirm that…"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:d679c8c4-ee41-40fc-8b47-cb429541fbc0:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797176877043,
+            "last_edited_time": 1797177321747,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "d679c8c4-ee41-40fc-8b47-cb429541fbc0"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "wJE0_Xgv9FRaEB9fPyUi2g,\"start\",\"end\"",
+                "n": {
+                  "wJE0_Xgv9FRaEB9fPyUi2g,\"start\",\"end\"": {
+                    "s": {
+                      "x": "wJE0_Xgv9FRaEB9fPyUi2g",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 13,
+                          "c": "Unfortunately"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            15
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            13
+                          ],
+                          "l": 11,
+                          "c": " I can conf"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            35
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            25
+                          ],
+                          "l": 8,
+                          "c": "irm that"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            46
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            42
+                          ],
+                          "l": 1,
+                          "c": "…"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            43
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            42
+                          ],
+                          "l": -3
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            26
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            25
+                          ],
+                          "l": -9
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            14
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            13
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43572a07-7ac7-8061-b6ef-e60b9d6bc345": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43572a07-7ac7-8061-b6ef-e60b9d6bc345",
+            "version": 781,
+            "type": "page",
+            "properties": {
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reels/Dgze3Jgh_4t/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/Dgze3Jgh_4t/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-14"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Feel"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Creatives"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "If you are a creative and your brand brand voice is a little spicy, this is a great way to share your views on AI vs. hand-made, and showcase your work.  "
+                ]
+              ],
+              "title": [
+                [
+                  "F*ck AI. I made this with my own two hands."
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:d9e73666-642b-42e3-80f1-3d8985e842b0:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797176626795,
+            "last_edited_time": 1797177903471,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "d9e73666-642b-42e3-80f1-3d8985e842b0"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "V848xUMg90qSpofWLhvZKA,\"start\",\"end\"",
+                "n": {
+                  "V848xUMg90qSpofWLhvZKA,\"start\",\"end\"": {
+                    "s": {
+                      "x": "V848xUMg90qSpofWLhvZKA",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 43,
+                          "c": "F*ck AI. I made this with my own two hands."
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43572a07-7ac7-80ca-b8f0-cde66e23601f": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43572a07-7ac7-80ca-b8f0-cde66e23601f",
+            "version": 874,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "Examples: \n"
+                ],
+                [
+                  "https://www.instagram.com/reel/Dgk3BRvpkdy/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reel/Dgk3BRvpkdy/"
+                    ]
+                  ]
+                ],
+                [
+                  " \n"
+                ],
+                [
+                  "https://www.instagram.com/reel/DgtSAHIO5QL/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reel/DgtSAHIO5QL/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n"
+                ],
+                [
+                  "https://www.instagram.com/reel/Dgn-3QChT75/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reel/Dgn-3QChT75/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n"
+                ],
+                [
+                  "https://www.instagram.com/reel/Dglhz7HhHL-/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reel/Dglhz7HhHL-/"
+                    ]
+                  ]
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/p/DgiSUbeJK-4/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DgiSUbeJK-4/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-14"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Feel"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This is Welcome Home content where you are simply calling out your target audience by name.  If your footage can relate to your niche, the better your reel will land with your idea viewers.  \n\nHere is the audio: "
+                ],
+                [
+                  "https://www.instagram.com/reels/audio/2417718128515468/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/audio/2417718128515468/"
+                    ]
+                  ]
+                ]
+              ],
+              "title": [
+                [
+                  "Hope all the ___[target audience] find my account before 2027"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:f0e6d034-6124-491c-8f89-901651932aa4:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797176315010,
+            "last_edited_time": 1797176580485,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "f0e6d034-6124-491c-8f89-901651932aa4"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "ADP4Bp9VdJsd1dSNm9LvBg,\"start\",\"end\"",
+                "n": {
+                  "ADP4Bp9VdJsd1dSNm9LvBg,\"start\",\"end\"": {
+                    "s": {
+                      "x": "ADP4Bp9VdJsd1dSNm9LvBg",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 1,
+                          "c": "H"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            3
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            1
+                          ],
+                          "l": 60,
+                          "c": "ope all the ___[target audience] find my account before 2027"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            2
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            1
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43572a07-7ac7-806a-97c7-dd714b160ff9": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43572a07-7ac7-806a-97c7-dd714b160ff9",
+            "version": 1804,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "You simply cannot say yes to every request, hold everyone's emotions, push through the exhaustion, ignore the tension in your jaw, sleep five hours, run on caffeine and call it \"just a busy season\" forever. Your body has been keeping score.  You are allowed to slow down before your body forces you to. "
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reels/DgkxA-phkF1/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/DgkxA-phkF1/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-14"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Shift"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Service-Providers"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This hook works best for coaches who have an audience who is burned out from trying to do it all.  It’s highly relatable because it delivers a massive list of all the things your audience is thinking, experiencing, and expecting of themselves.  You are giving them permission to do less.  This would work best for coaches who deal with burnout, stress, nervous system, mindset, parenting, wellness, leadership, high-achievers, etc.  \n\nOr you could use this hook to challenge a myth or a commonly held belief in your industry.  "
+                ]
+              ],
+              "title": [
+                [
+                  "You simply cannot…"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:57c750f2-c1af-4f08-ae2b-56bf32a4aa80:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797175444158,
+            "last_edited_time": 1797176089707,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "57c750f2-c1af-4f08-ae2b-56bf32a4aa80"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "l1dw9icUsl4yeMFyRgDj6g,\"start\",\"end\"",
+                "n": {
+                  "l1dw9icUsl4yeMFyRgDj6g,\"start\",\"end\"": {
+                    "s": {
+                      "x": "l1dw9icUsl4yeMFyRgDj6g",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 1,
+                          "c": "Y"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            8
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            1
+                          ],
+                          "l": 16,
+                          "c": "ou simply cannot"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            27
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            23
+                          ],
+                          "l": 1,
+                          "c": "…"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            24
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            23
+                          ],
+                          "l": -3
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            2
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            1
+                          ],
+                          "l": -6
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43572a07-7ac7-8053-86c8-fa28edaf33d9": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43572a07-7ac7-8053-86c8-fa28edaf33d9",
+            "version": 1961,
+            "type": "page",
+            "properties": {
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reels/DexRepISNmX/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/DexRepISNmX/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-14"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Feel"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Creatives"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "You may already know this creator, he is an artist, has a huge following and an even huge-r personality ;)  This is a talking head and voice-over reel where he shares the reason he creates.  There are many artists that are hesitant to really share who they are with their audience, when I strongly encourage you to do what Daren does here, pull back the curtain and share your perspective on art, and life - because viewers want that deeper human connection, and,  people buy from people.  \n\nNotice that he weaves in moments of talking head, and then shot clips of his work as he narrates a voice-over. "
+                ]
+              ],
+              "title": [
+                [
+                  "Intro talking head/VO reel"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:48e64ba7-a898-4616-b2bd-088990be79b2:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797174954661,
+            "last_edited_time": 1797175402749,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "2fe6faf5-e6fd-46c8-a62b-612c512340a5",
+              "48e64ba7-a898-4616-b2bd-088990be79b2"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "VeeZZx5AKq6EiOv3-diLAQ,\"start\",\"end\"",
+                "n": {
+                  "VeeZZx5AKq6EiOv3-diLAQ,\"start\",\"end\"": {
+                    "s": {
+                      "x": "VeeZZx5AKq6EiOv3-diLAQ",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 18,
+                          "c": "Intro talking head"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            24
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            18
+                          ],
+                          "l": 3,
+                          "c": "/VO"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            19
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            18
+                          ],
+                          "l": 5,
+                          "c": " reel"
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43572a07-7ac7-8014-86a9-c4c17a8684f3": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43572a07-7ac7-8014-86a9-c4c17a8684f3",
+            "version": 2275,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "A little friendly advice before you host the inlaws over the holidays \n\nA little friendly advice if you want to maintain your sanity as a mom over the holidays \n\nA little friendly advice before you overspend on gifts this holiday\n\nA little friendly advice before you skip workouts until January \n\nA little friendly advice before you try to make this the “perfect” holiday"
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/p/DgVr6A2gZ_9/?img_index=1",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DgVr6A2gZ_9/?img_index=1"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-14"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Carousel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Learn"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This hook could be used for any topic outside of the holidays, but if you can make it timely and about the holidays, I recommend it.  You’re positioning yourself as a friend helping out another friend with some helpful advice that is relevant to your niche.  Keep it to one piece of advice per slide and make sure that it has an image (or video clip) of you so that your audience makes the association.  "
+                ]
+              ],
+              "title": [
+                [
+                  "A little friendly advice before…"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:b242dbc1-3a7d-4abe-ac1b-be059981d515:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797174477050,
+            "last_edited_time": 1797174876411,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "a2254692-e59d-4723-8058-49a76a12225b",
+              "b242dbc1-3a7d-4abe-ac1b-be059981d515"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "1Oz-cq6tWBcWbf4pX8cdRQ,\"start\",\"end\"",
+                "n": {
+                  "1Oz-cq6tWBcWbf4pX8cdRQ,\"start\",\"end\"": {
+                    "s": {
+                      "x": "1Oz-cq6tWBcWbf4pX8cdRQ",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 2,
+                          "c": "A "
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            4
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            2
+                          ],
+                          "l": 22,
+                          "c": "little friendly advice"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            30
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            25
+                          ],
+                          "l": 7,
+                          "c": " before"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            29
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            25
+                          ],
+                          "l": 1,
+                          "c": "…"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            26
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            25
+                          ],
+                          "l": -3
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "pPoG6Ssd2M0Y",
+                            3
+                          ],
+                          "o": [
+                            "pPoG6Ssd2M0Y",
+                            2
+                          ],
+                          "l": -1
                         },
                         {
                           "t": "e"
@@ -71943,6 +73177,7 @@
     "31372a07-7ac7-81a2-a762-000b87e52b41"
   ],
   "allBlockIds": [
+    "43572a07-7ac7-80db-a00e-e00ed3054bdc",
     "42e72a07-7ac7-803e-aa09-d9601b9b5ee6",
     "42e72a07-7ac7-80ba-b3a6-c0ea306e2aa0",
     "42e72a07-7ac7-807e-b866-fde616f0eba1",
@@ -72119,6 +73354,10 @@
     "31372a07-7ac7-8153-9c5d-c17eee17338d",
     "31372a07-7ac7-81f9-9674-f878ecbc3ff4",
     "31372a07-7ac7-81ff-91fd-c9cbd1e7e1fd",
+    "43572a07-7ac7-80b8-8624-f9cff4cfd1a6",
+    "43572a07-7ac7-8095-8bef-dc80ab8b003c",
+    "43572a07-7ac7-80ca-b8f0-cde66e23601f",
+    "43572a07-7ac7-8014-86a9-c4c17a8684f3",
     "42e72a07-7ac7-807f-88d9-dd9a335f6297",
     "42e72a07-7ac7-80f1-88b2-c96f4740f06f",
     "42e72a07-7ac7-8013-ae28-d72a29b0775f",
@@ -72258,6 +73497,8 @@
     "37972a07-7ac7-807d-a515-fced0d772c25",
     "37872a07-7ac7-80fb-90fb-dc5107c656d1",
     "37872a07-7ac7-8066-9ddd-e1aa56143488",
+    "43572a07-7ac7-8061-b6ef-e60b9d6bc345",
+    "43572a07-7ac7-8053-86c8-fa28edaf33d9",
     "42672a07-7ac7-80db-b9e1-fe4394414291",
     "42072a07-7ac7-805b-9a76-d92a9b609b86",
     "41972a07-7ac7-8067-b061-ea9af3ef1de4",
@@ -72304,6 +73545,7 @@
     "37f72a07-7ac7-8044-b884-effafc371eca",
     "37972a07-7ac7-806e-b2d1-ca4e9a654bb6",
     "37972a07-7ac7-80a2-be38-ca4bd8534c76",
+    "43572a07-7ac7-806a-97c7-dd714b160ff9",
     "42672a07-7ac7-807b-bd25-c58c34e8d792",
     "41972a07-7ac7-80ae-b7d5-f168fa27fcbc",
     "41972a07-7ac7-80e8-8de7-ee6ad4252b70",
@@ -72357,5 +73599,5 @@
       "collectionQuerier"
     ]
   },
-  "lastUpdatedAtMs": 1796585291704
+  "lastUpdatedAtMs": 1797177903894
 }

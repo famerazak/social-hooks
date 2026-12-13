@@ -151,7 +151,7 @@
         "value": {
           "value": {
             "id": "31372a07-7ac7-8186-b6fc-fb89ffa02db8",
-            "version": 362,
+            "version": 371,
             "type": "collection_view_page",
             "view_ids": [
               "31372a07-7ac7-8103-98bb-000ca2522c4b"
@@ -189,7 +189,7 @@
               }
             ],
             "created_time": 1772130839482,
-            "last_edited_time": 1796584925504,
+            "last_edited_time": 1797177370556,
             "parent_id": "29e72a07-7ac7-8030-8de1-e0c67b827815",
             "parent_table": "block",
             "alive": true,
@@ -697,7 +697,7 @@
         "value": {
           "value": {
             "id": "31372a07-7ac7-8103-98bb-000ca2522c4b",
-            "version": 797,
+            "version": 815,
             "type": "table",
             "format": {
               "property_filters": [
@@ -812,6 +812,15 @@
               "42e72a07-7ac7-8011-bc6c-e49c6347177a",
               "42e72a07-7ac7-807e-b866-fde616f0eba1",
               "42e72a07-7ac7-80ba-b3a6-c0ea306e2aa0",
+              "43572a07-7ac7-8067-ab50-caaf84169c3b",
+              "43572a07-7ac7-80db-a00e-e00ed3054bdc",
+              "43572a07-7ac7-80b8-8624-f9cff4cfd1a6",
+              "43572a07-7ac7-8095-8bef-dc80ab8b003c",
+              "43572a07-7ac7-8061-b6ef-e60b9d6bc345",
+              "43572a07-7ac7-80ca-b8f0-cde66e23601f",
+              "43572a07-7ac7-806a-97c7-dd714b160ff9",
+              "43572a07-7ac7-8053-86c8-fa28edaf33d9",
+              "43572a07-7ac7-8014-86a9-c4c17a8684f3",
               "42e72a07-7ac7-807f-88d9-dd9a335f6297",
               "42e72a07-7ac7-80f1-88b2-c96f4740f06f",
               "42e72a07-7ac7-8013-ae28-d72a29b0775f",
@@ -1235,7 +1244,7 @@
             ],
             "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
             "created_time": 1788106026083,
-            "last_edited_time": 1796584935761,
+            "last_edited_time": 1797177370556,
             "created_by_table": "notion_user",
             "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
             "nav_parent_table": "block",
