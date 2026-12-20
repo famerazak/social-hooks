@@ -11,6 +11,20 @@
           "42e72a07-7ac7-807e-b866-fde616f0eba1",
           "42e72a07-7ac7-80ba-b3a6-c0ea306e2aa0",
           "43572a07-7ac7-80db-a00e-e00ed3054bdc",
+          "43b72a07-7ac7-8098-9644-f8393681bae1",
+          "43b72a07-7ac7-801f-9507-f3e808b61266",
+          "43b72a07-7ac7-8026-b603-f7692728cbc7",
+          "43b72a07-7ac7-802a-a029-f8684507cf89",
+          "43b72a07-7ac7-80bc-a592-d2d74bb104d5",
+          "43b72a07-7ac7-8037-9a06-f0ab21b46690",
+          "43b72a07-7ac7-8083-82bb-c4e50beb9a5b",
+          "43b72a07-7ac7-800e-b1db-dcba8f4cee4b",
+          "43b72a07-7ac7-80ca-8702-f5fc69488ea8",
+          "43b72a07-7ac7-8028-a905-e93f23e41a89",
+          "43b72a07-7ac7-804d-85ef-fa2c6d08d101",
+          "43b72a07-7ac7-801a-a695-f4e4cc0b3dac",
+          "43b72a07-7ac7-80dc-abf4-f088ec9dfc1a",
+          "43b72a07-7ac7-80ef-b8ae-ebc76bd90a0f",
           "43572a07-7ac7-80b8-8624-f9cff4cfd1a6",
           "43572a07-7ac7-8095-8bef-dc80ab8b003c",
           "43572a07-7ac7-8061-b6ef-e60b9d6bc345",
@@ -416,7 +430,7 @@
         "hasMore": false
       }
     },
-    "sizeHint": 407,
+    "sizeHint": 421,
     "rowCountStatus": "under"
   },
   "recordMap": {
@@ -759,6 +773,2773 @@
                       "i": [
                         {
                           "t": "s"
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43b72a07-7ac7-8098-9644-f8393681bae1": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43b72a07-7ac7-8098-9644-f8393681bae1",
+            "version": 837,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "  • "
+                ],
+                [
+                  "https://www.instagram.com/p/DhBLiHnx_L7/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DhBLiHnx_L7/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/p/DhCgykISJ3p/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DhCgykISJ3p/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/p/DhDvx0nhduQ/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DhDvx0nhduQ/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/p/DhCKwSqq_7_/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DhCKwSqq_7_/"
+                    ]
+                  ]
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/p/DhCKwSqq_7_/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DhCKwSqq_7_/"
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Feel"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This one is all about identity and belonging.  You are sharing something that you (and your audience) love.  Make sure that your footage shows what you are saying. Ideally you are using short 2-3 second clips that keep visual attention.  "
+                ]
+              ],
+              "title": [
+                [
+                  "I love ___ because what do you mean I can…"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:15eaeda8-d9e6-412c-81b8-f71f93488d7c:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797714747827,
+            "last_edited_time": 1797714988272,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "15eaeda8-d9e6-412c-81b8-f71f93488d7c"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "hgFxf7oLe6BdJkmpdKU7Vw,\"start\",\"end\"",
+                "n": {
+                  "hgFxf7oLe6BdJkmpdKU7Vw,\"start\",\"end\"": {
+                    "s": {
+                      "x": "hgFxf7oLe6BdJkmpdKU7Vw",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 4,
+                          "c": "I lo"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            10
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            4
+                          ],
+                          "l": 37,
+                          "c": "ve ___ because what do you mean I can"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            56
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            46
+                          ],
+                          "l": 1,
+                          "c": "…"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            53
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            46
+                          ],
+                          "l": -3
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            47
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            46
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            50
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            47
+                          ],
+                          "l": -3
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            48
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            47
+                          ],
+                          "l": -2
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            7
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            4
+                          ],
+                          "l": -3
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            5
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            4
+                          ],
+                          "l": -2
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43b72a07-7ac7-801f-9507-f3e808b61266": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43b72a07-7ac7-801f-9507-f3e808b61266",
+            "version": 3,
+            "type": "page",
+            "created_time": 1797716358243,
+            "last_edited_time": 1797716358258,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "733ggf5HtzGsYT3NQ0LogA,\"start\",\"end\"",
+                "n": {
+                  "733ggf5HtzGsYT3NQ0LogA,\"start\",\"end\"": {
+                    "s": {
+                      "x": "733ggf5HtzGsYT3NQ0LogA",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43b72a07-7ac7-8026-b603-f7692728cbc7": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43b72a07-7ac7-8026-b603-f7692728cbc7",
+            "version": 3,
+            "type": "page",
+            "created_time": 1797716358341,
+            "last_edited_time": 1797716358347,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "jK4-PInbNKEX_6zzmR2H0A,\"start\",\"end\"",
+                "n": {
+                  "jK4-PInbNKEX_6zzmR2H0A,\"start\",\"end\"": {
+                    "s": {
+                      "x": "jK4-PInbNKEX_6zzmR2H0A",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43b72a07-7ac7-802a-a029-f8684507cf89": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43b72a07-7ac7-802a-a029-f8684507cf89",
+            "version": 2068,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "5 things I changed when I decided building my brand online was more important than feeling cringe\n\n7 things I changed when I decided I was going to be the first woman in my family who is strong and indepandant in her 80’s. \n\n9 things I changed when I decided that the hoarding gene stopped with me\n\n"
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reels/DgV-dSWyHyC/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/DgV-dSWyHyC/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-28"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Shift"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This hook works best for niches where you help your audience with a transformation or some sort of cycle-breaking.  You are sharing from lived experience, which makes it feel approachable and less teach-y.  This would also work well as a carousel because it’s a listicle.  "
+                ]
+              ],
+              "title": [
+                [
+                  "# of things I changed when I decided I was going to ___ [achieve desired result/state]"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:1e507b2d-f022-40dd-ac70-e4030613779e:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797717547294,
+            "last_edited_time": 1797717926674,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "bf97f282-9231-4892-b585-f620be8cf1b8",
+              "1e507b2d-f022-40dd-ac70-e4030613779e"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "u5dbh2Bh4OWb0w2T1RzHdw,\"start\",\"end\"",
+                "n": {
+                  "u5dbh2Bh4OWb0w2T1RzHdw,\"start\",\"end\"": {
+                    "s": {
+                      "x": "u5dbh2Bh4OWb0w2T1RzHdw",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 9,
+                          "c": "# of thin"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            69
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            9
+                          ],
+                          "l": 1,
+                          "c": "g"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            10
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            9
+                          ],
+                          "l": 35,
+                          "c": "s I changed when I decided I was go"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            46
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            44
+                          ],
+                          "l": 6,
+                          "c": "ing to"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            57
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            51
+                          ],
+                          "l": 6,
+                          "c": " ___ ["
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            71
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            62
+                          ],
+                          "l": 5,
+                          "c": "achie"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            77
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            75
+                          ],
+                          "l": 24,
+                          "c": "ve desired result/state]"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            76
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            75
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            70
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            62
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            63
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            62
+                          ],
+                          "l": -6
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            52
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            51
+                          ],
+                          "l": -5
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            45
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            44
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43b72a07-7ac7-80bc-a592-d2d74bb104d5": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43b72a07-7ac7-80bc-a592-d2d74bb104d5",
+            "version": 1806,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "Somewhere a bunch of silver foxes are finally dressing like they have somewhere to be\n\nSomewhere a bunch of grammas are deadlifting in their garages\n\nSomewhere a bunch of corporate women are staying up late nights to build their dream business and exit plan"
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reels/DgZCAmBxdkB/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/DgZCAmBxdkB/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-28"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Feel"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This is community-building content where you are sharing the thing that you and your target audience do that is uncommon, or silly, or relatable.  This is also what I call Welcome Home content because this serves the purpose of calling in your target audience by name and activity.  "
+                ]
+              ],
+              "title": [
+                [
+                  "Somewhere a bunch of ___ [target audience] are ___ [doing specific thing]"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:ec6e86c3-5f2a-465b-8a79-8dd4f3a96157:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797716959363,
+            "last_edited_time": 1797717508093,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "926b4351-4bd5-43c8-9263-611bdbed5e45",
+              "06fddf06-c3ed-405e-b852-4f7ae6d448ea",
+              "d20e0bff-564f-4504-8ad9-952933c2d73f",
+              "ec6e86c3-5f2a-465b-8a79-8dd4f3a96157"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "fe7BWSIqEJdoc4gKRTKe5g,\"start\",\"end\"",
+                "n": {
+                  "fe7BWSIqEJdoc4gKRTKe5g,\"start\",\"end\"": {
+                    "s": {
+                      "x": "fe7BWSIqEJdoc4gKRTKe5g",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 25,
+                          "c": "Somewhere a bunch of ___ "
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            33
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            25
+                          ],
+                          "l": 4,
+                          "c": "[tar"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            41
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            36
+                          ],
+                          "l": 12,
+                          "c": "get audience"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            118
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            52
+                          ],
+                          "l": 1,
+                          "c": "]"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            53
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            52
+                          ],
+                          "l": 8,
+                          "c": " are ___"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            123
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            60
+                          ],
+                          "l": 23,
+                          "c": " [doing specific thing]"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            61
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            60
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            122
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            61
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            119
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            61
+                          ],
+                          "l": -3
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            63
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            61
+                          ],
+                          "l": -16
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            80
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            78
+                          ],
+                          "l": -38
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            79
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            78
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            62
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            61
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            37
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            36
+                          ],
+                          "l": -4
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            26
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            25
+                          ],
+                          "l": -7
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43b72a07-7ac7-8037-9a06-f0ab21b46690": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43b72a07-7ac7-8037-9a06-f0ab21b46690",
+            "version": 1668,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "You started a doughnut business and now you have to make content\n\nYou started a landscaping business and now you have to make content \n\nYou started a hair salon and now you have to make content "
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reels/DfSHqXhMOm_/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/DfSHqXhMOm_/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-28"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Laugh"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This one is just purely relatable and funny because every small business owner who is trying to figure out content creation feels the same exact way. It’s a simple way to bond with your audience, put a smile on their face, and show the human side of marketing your small business."
+                ]
+              ],
+              "title": [
+                [
+                  "You started a ___ business and now you have to make content"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:43619efb-e7ce-4f63-a189-4380a8400be7:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797716724816,
+            "last_edited_time": 1797716955590,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "43619efb-e7ce-4f63-a189-4380a8400be7"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "UwqwarUbwz6HnXVc4MHKJQ,\"start\",\"end\"",
+                "n": {
+                  "UwqwarUbwz6HnXVc4MHKJQ,\"start\",\"end\"": {
+                    "s": {
+                      "x": "UwqwarUbwz6HnXVc4MHKJQ",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 7,
+                          "c": "You sta"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            13
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            7
+                          ],
+                          "l": 52,
+                          "c": "rted a ___ business and now you have to make content"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            8
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            7
+                          ],
+                          "l": -5
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43b72a07-7ac7-8083-82bb-c4e50beb9a5b": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43b72a07-7ac7-8083-82bb-c4e50beb9a5b",
+            "version": 1535,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "underrated advice for postpartum moms traveling with newborns over the holidays: \n\nunderrated hosting advice for your holiday parties: \n\nunderrated wedding planning advice for 2027 brides: "
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reels/Dgfa_zZxRYc/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/Dgfa_zZxRYc/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-28"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Learn"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This reel is about giving short bits of useful, but not commonly done, advice to your audience. Make it feel like its advice that is coming from a friend who’s been there, who has lived experience, which builds trust.  "
+                ]
+              ],
+              "title": [
+                [
+                  "Underrated ___ [holiday/niche]advice:…"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:1760e663-e093-4e63-ac06-c0fc5e627ff2:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797716361316,
+            "last_edited_time": 1797716715348,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "cedccfa9-aba9-4025-8d69-c2c53b2a87cb",
+              "1760e663-e093-4e63-ac06-c0fc5e627ff2"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "35dBosvwFiLzRgfIgHN35A,\"start\",\"end\"",
+                "n": {
+                  "35dBosvwFiLzRgfIgHN35A,\"start\",\"end\"": {
+                    "s": {
+                      "x": "35dBosvwFiLzRgfIgHN35A",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 11,
+                          "c": "Underrated "
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            26
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            11
+                          ],
+                          "l": 4,
+                          "c": "___ "
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            43
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            29
+                          ],
+                          "l": 15,
+                          "c": "[holiday/niche]"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            41
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            29
+                          ],
+                          "l": -2
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            30
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            29
+                          ],
+                          "l": 7,
+                          "c": "advice:"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            40
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            36
+                          ],
+                          "l": 1,
+                          "c": "…"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            37
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            36
+                          ],
+                          "l": -3
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            12
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            11
+                          ],
+                          "l": -14
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43b72a07-7ac7-800e-b1db-dcba8f4cee4b": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43b72a07-7ac7-800e-b1db-dcba8f4cee4b",
+            "version": 1039,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "  • "
+                ],
+                [
+                  "https://www.instagram.com/p/Dg8Vf6kTwPy/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/Dg8Vf6kTwPy/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/p/Dg-29PKTFMK/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/Dg-29PKTFMK/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/p/Dg6AoRQSLXC/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/Dg6AoRQSLXC/"
+                    ]
+                  ]
+                ],
+                [
+                  " "
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reels/DhF-A8tO9xa/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/DhF-A8tO9xa/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-21"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Feel"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "Here you are, obviously, sharing the mood with which your’e headed into 2027, and possibly sharing a bit about how 2026 has ended.  The goal here is to connect with your audience, to resonate with finishing out a year and starting a new one in a different space.  "
+                ]
+              ],
+              "title": [
+                [
+                  "2027 mood: after…"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:a0e94a58-3b78-4509-975c-e54dac898725:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797715460991,
+            "last_edited_time": 1797715876251,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "a0e94a58-3b78-4509-975c-e54dac898725"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "4lPszw_Va95oJXhqMVmWXg,\"start\",\"end\"",
+                "n": {
+                  "4lPszw_Va95oJXhqMVmWXg,\"start\",\"end\"": {
+                    "s": {
+                      "x": "4lPszw_Va95oJXhqMVmWXg",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 5,
+                          "c": "2027 "
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            10
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            5
+                          ],
+                          "l": 11,
+                          "c": "mood: after"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            28
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            20
+                          ],
+                          "l": 1,
+                          "c": "…"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            25
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            20
+                          ],
+                          "l": -3
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            21
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            20
+                          ],
+                          "l": -4
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            6
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            5
+                          ],
+                          "l": -4
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43b72a07-7ac7-80ca-8702-f5fc69488ea8": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43b72a07-7ac7-80ca-8702-f5fc69488ea8",
+            "version": 1132,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "  • "
+                ],
+                [
+                  "https://www.instagram.com/reel/DgaeRsrgDca/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reel/DgaeRsrgDca/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/reel/DfzhJulqeMu/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reel/DfzhJulqeMu/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/reel/DgwDKLWy2lx/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reel/DgwDKLWy2lx/"
+                    ]
+                  ]
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reels/DgvEpXKu2wF/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/DgvEpXKu2wF/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-21"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Feel"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This is inspirational content, where you are showing what it looks like to stretch beyond your comfort zone, go after a dream, or create something you’ve never created before.  Take notice of how the the video clips align with the beat of the music - that make is so satisfying to watch. \n\nUse this audio: "
+                ],
+                [
+                  "https://www.instagram.com/reels/audio/27906831595640614/?e=f8b8e831-a613-4df3-8760-ce461bee70cb&g=5",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/audio/27906831595640614/?e=f8b8e831-a613-4df3-8760-ce461bee70cb&g=5"
+                    ]
+                  ]
+                ]
+              ],
+              "title": [
+                [
+                  "If you don’t fail, you’re not even trying…"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:208d42c3-f112-4076-8e85-86a1b32ca309:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797715002426,
+            "last_edited_time": 1797715321285,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "208d42c3-f112-4076-8e85-86a1b32ca309"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "tDvq4gNvII9XB-lJ8jkXrg,\"start\",\"end\"",
+                "n": {
+                  "tDvq4gNvII9XB-lJ8jkXrg,\"start\",\"end\"": {
+                    "s": {
+                      "x": "tDvq4gNvII9XB-lJ8jkXrg",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 10,
+                          "c": "If you don"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            12
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            10
+                          ],
+                          "l": 12,
+                          "c": "’t fail, you"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            25
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            23
+                          ],
+                          "l": 11,
+                          "c": "’re not eve"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            37
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            35
+                          ],
+                          "l": 8,
+                          "c": "n trying"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            48
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            44
+                          ],
+                          "l": 1,
+                          "c": "…"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            45
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            44
+                          ],
+                          "l": -3
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            36
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            35
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            24
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            23
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            11
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            10
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43b72a07-7ac7-8028-a905-e93f23e41a89": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43b72a07-7ac7-8028-a905-e93f23e41a89",
+            "version": 1217,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "  • "
+                ],
+                [
+                  "https://www.instagram.com/reel/Ddo_tNqsbkR/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reel/Ddo_tNqsbkR/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/reel/DhFX8VgBkK5/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reel/DhFX8VgBkK5/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/reel/Df-kl-ZBpuO/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reel/Df-kl-ZBpuO/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/reel/DgQKGtRB8VE/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reel/DgQKGtRB8VE/"
+                    ]
+                  ]
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reel/Dfh-gMnJaYR/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reel/Dfh-gMnJaYR/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-21"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Learn"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "In this reel you are basically showing the wrong way and the right way of doing something your audience wants to do.  The text hook on screen needs to be specific, and then you are lining up the audio to your clips of do’s and dont’s.  You could also adapt this to show things that you (and your target audience) don’t like, versus the things you do like - see examples below.  \n\nUse this audio: "
+                ],
+                [
+                  "https://www.instagram.com/reels/audio/39899298129669216/?e=bcb39e98-7c8d-4523-918c-47abd913ff5c&g=5",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/audio/39899298129669216/?e=bcb39e98-7c8d-4523-918c-47abd913ff5c&g=5"
+                    ]
+                  ]
+                ]
+              ],
+              "title": [
+                [
+                  "How to… (no, no, no, no, no…yes)"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:30c36825-64e6-40d9-8b1f-a01728ef51fc:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797713946381,
+            "last_edited_time": 1797714496071,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "bbdd7995-5caa-4715-988f-d99597f436fb",
+              "30c36825-64e6-40d9-8b1f-a01728ef51fc"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "SbN1_q39bz6wT-HV0Ur-2Q,\"start\",\"end\"",
+                "n": {
+                  "SbN1_q39bz6wT-HV0Ur-2Q,\"start\",\"end\"": {
+                    "s": {
+                      "x": "SbN1_q39bz6wT-HV0Ur-2Q",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 1,
+                          "c": "H"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            12
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            1
+                          ],
+                          "l": 5,
+                          "c": "ow to"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            20
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            16
+                          ],
+                          "l": 21,
+                          "c": "… (no, no, no, no, no"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            44
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            40
+                          ],
+                          "l": 5,
+                          "c": "…yes)"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            41
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            40
+                          ],
+                          "l": -3
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            17
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            16
+                          ],
+                          "l": -3
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            4
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            1
+                          ],
+                          "l": -4
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            11
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            7
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            8
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            7
+                          ],
+                          "l": -3
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            2
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            1
+                          ],
+                          "l": -2
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43b72a07-7ac7-804d-85ef-fa2c6d08d101": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43b72a07-7ac7-804d-85ef-fa2c6d08d101",
+            "version": 1255,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "Life after divorce in your 50’s\n\nLife after no longer wearing makeup\n\nLife after leaving the city to start our homesteading journey\n\nLife after putting everyone else first for decades"
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reels/Dg8QhVxqtfR/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/Dg8QhVxqtfR/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-21"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Feel"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This reel is all about the transformation, about what like looks and feels like now that you’ve accomplished or done the thing that your target audience wants.  Notice the short clips that keep your visual attention. This would also work well as a carousel. "
+                ]
+              ],
+              "title": [
+                [
+                  "Life after ___ [specific change]"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:87db9c23-d189-450d-b34c-575806f510d9:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797713635914,
+            "last_edited_time": 1797713922900,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "ee295314-4a92-4e55-af4d-5a1b79e78a56",
+              "87db9c23-d189-450d-b34c-575806f510d9"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "qMOOnpWmJb2h6AAZoDZowA,\"start\",\"end\"",
+                "n": {
+                  "qMOOnpWmJb2h6AAZoDZowA,\"start\",\"end\"": {
+                    "s": {
+                      "x": "qMOOnpWmJb2h6AAZoDZowA",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 18,
+                          "c": "Life after ___ [sp"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            20
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            18
+                          ],
+                          "l": 14,
+                          "c": "ecific change]"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            19
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            18
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43b72a07-7ac7-801a-a695-f4e4cc0b3dac": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43b72a07-7ac7-801a-a695-f4e4cc0b3dac",
+            "version": 2196,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "Things I’m not taking into 2027 as a recovering people pleaser\n\nThings I’m not taking into 2027 as a stay-at-home mom who left her career to be home\n\nThings I’m not taking into 2027 as a solopreneur fighting burnout \n"
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/p/Dg0vi2FmFeS/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/Dg0vi2FmFeS/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-21"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Carousel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Shift"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This is a carousel about what you (and your target audience) are letting go of in the new year in order to become the desired version of you - a form of new years resolutions.  I recommend adding specificity to the hook so that your target audience (and the algorithm) know immediately who its for - see examples below.  Keep it to one idea per slide. "
+                ]
+              ],
+              "title": [
+                [
+                  "Things I‘m not taking into 2027"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:8049c20b-f839-41d4-b64d-dd501f641cab:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797696632815,
+            "last_edited_time": 1797713559618,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "26bcaffd-1c5f-49e1-afc0-73db2e30e615",
+              "8049c20b-f839-41d4-b64d-dd501f641cab"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "vIVqMCo0wjKuQFN4C3vp8g,\"start\",\"end\"",
+                "n": {
+                  "vIVqMCo0wjKuQFN4C3vp8g,\"start\",\"end\"": {
+                    "s": {
+                      "x": "vIVqMCo0wjKuQFN4C3vp8g",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 8,
+                          "c": "Things I"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            11
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            8
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            12
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            11
+                          ],
+                          "l": 23,
+                          "c": "‘m not taking into 2027"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            9
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            8
+                          ],
+                          "l": -2
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43b72a07-7ac7-80dc-abf4-f088ec9dfc1a": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43b72a07-7ac7-80dc-abf4-f088ec9dfc1a",
+            "version": 1048,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "  • "
+                ],
+                [
+                  "https://www.instagram.com/p/DQGgqo6jJOf/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DQGgqo6jJOf/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/p/DejW2qHCkcP/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DejW2qHCkcP/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/p/DdwOyysRdH4/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DdwOyysRdH4/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/p/DeTEF9MRQqC/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/DeTEF9MRQqC/"
+                    ]
+                  ]
+                ],
+                [
+                  "\n  • "
+                ],
+                [
+                  "https://www.instagram.com/p/Dg9VF3Pt8lM/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/p/Dg9VF3Pt8lM/"
+                    ]
+                  ]
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reels/Dg9EtTwM4-j/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/Dg9EtTwM4-j/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-21"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Shift"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This is a classic hook that has stood the test of time.  You are nudging your audience to do the thing (or stop doing the thing) they’ve been considering, wanting, hesitant to do, or never thought of doing before.  As always, show and tell where possible - show you doing the thing you’re talking about. "
+                ]
+              ],
+              "title": [
+                [
+                  "This is your sing to ___"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:ee811d64-6ce1-4021-9f89-40fa8b0d7648:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797696156817,
+            "last_edited_time": 1797696610320,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "ee811d64-6ce1-4021-9f89-40fa8b0d7648"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "nkK8MjOrXQQ8o9lhXJ3c8w,\"start\",\"end\"",
+                "n": {
+                  "nkK8MjOrXQQ8o9lhXJ3c8w,\"start\",\"end\"": {
+                    "s": {
+                      "x": "nkK8MjOrXQQ8o9lhXJ3c8w",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 1,
+                          "c": "T"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            6
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            1
+                          ],
+                          "l": 8,
+                          "c": "his is y"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            15
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            13
+                          ],
+                          "l": 15,
+                          "c": "our sing to ___"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            14
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            13
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            2
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            1
+                          ],
+                          "l": -4
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43b72a07-7ac7-80ef-b8ae-ebc76bd90a0f": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43b72a07-7ac7-80ef-b8ae-ebc76bd90a0f",
+            "version": 1831,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "POV you only have one hour to batch a week of content \n\nPOV you only have once carry-on for a 7-day trip\n\nPOV you only have $100 to set a holiday table\n\nPOV you only have that old little black dress for the holiday party"
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reels/De-OhqxNwnV/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/De-OhqxNwnV/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-21"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Learn"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "Here you are naming a resource your audience is short on (time, money, energy, ideas) and show them a shortcut that still gets the job done. Notice the short video clips showing the steps in the process - it keeps viewer attention. "
+                ]
+              ],
+              "title": [
+                [
+                  "POV you only have ___ [limited resource] to ___ [accomplish thing]"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:7c10eb39-c7e1-4d61-b70f-5e0962d440f7:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797692533072,
+            "last_edited_time": 1797693277807,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "7c10eb39-c7e1-4d61-b70f-5e0962d440f7"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "rIH-tU88Sj9MEewRWP2CXA,\"start\",\"end\"",
+                "n": {
+                  "rIH-tU88Sj9MEewRWP2CXA,\"start\",\"end\"": {
+                    "s": {
+                      "x": "rIH-tU88Sj9MEewRWP2CXA",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 18,
+                          "c": "POV you only have "
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            23
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            18
+                          ],
+                          "l": 4,
+                          "c": "___ "
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            29
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            26
+                          ],
+                          "l": 17,
+                          "c": "[limited resource"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            47
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            45
+                          ],
+                          "l": 15,
+                          "c": "] to ___ [accom"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            69
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            61
+                          ],
+                          "l": 12,
+                          "c": "plish thing]"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            68
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            61
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            62
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            61
+                          ],
+                          "l": -6
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            46
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            45
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            27
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            26
+                          ],
+                          "l": -2
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "SYUeGe_3_6py",
+                            19
+                          ],
+                          "o": [
+                            "SYUeGe_3_6py",
+                            18
+                          ],
+                          "l": -4
                         },
                         {
                           "t": "e"
@@ -73177,6 +75958,8 @@
     "31372a07-7ac7-81a2-a762-000b87e52b41"
   ],
   "allBlockIds": [
+    "43b72a07-7ac7-8026-b603-f7692728cbc7",
+    "43b72a07-7ac7-801f-9507-f3e808b61266",
     "43572a07-7ac7-80db-a00e-e00ed3054bdc",
     "42e72a07-7ac7-803e-aa09-d9601b9b5ee6",
     "42e72a07-7ac7-80ba-b3a6-c0ea306e2aa0",
@@ -73354,6 +76137,18 @@
     "31372a07-7ac7-8153-9c5d-c17eee17338d",
     "31372a07-7ac7-81f9-9674-f878ecbc3ff4",
     "31372a07-7ac7-81ff-91fd-c9cbd1e7e1fd",
+    "43b72a07-7ac7-802a-a029-f8684507cf89",
+    "43b72a07-7ac7-80bc-a592-d2d74bb104d5",
+    "43b72a07-7ac7-8037-9a06-f0ab21b46690",
+    "43b72a07-7ac7-8083-82bb-c4e50beb9a5b",
+    "43b72a07-7ac7-800e-b1db-dcba8f4cee4b",
+    "43b72a07-7ac7-80ca-8702-f5fc69488ea8",
+    "43b72a07-7ac7-8098-9644-f8393681bae1",
+    "43b72a07-7ac7-8028-a905-e93f23e41a89",
+    "43b72a07-7ac7-804d-85ef-fa2c6d08d101",
+    "43b72a07-7ac7-801a-a695-f4e4cc0b3dac",
+    "43b72a07-7ac7-80dc-abf4-f088ec9dfc1a",
+    "43b72a07-7ac7-80ef-b8ae-ebc76bd90a0f",
     "43572a07-7ac7-80b8-8624-f9cff4cfd1a6",
     "43572a07-7ac7-8095-8bef-dc80ab8b003c",
     "43572a07-7ac7-80ca-b8f0-cde66e23601f",
@@ -73599,5 +76394,5 @@
       "collectionQuerier"
     ]
   },
-  "lastUpdatedAtMs": 1797177903894
+  "lastUpdatedAtMs": 1797726735737
 }

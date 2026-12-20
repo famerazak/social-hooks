@@ -237,7 +237,7 @@
         "value": {
           "value": {
             "id": "31372a07-7ac7-8186-b6fc-fb89ffa02db8",
-            "version": 371,
+            "version": 385,
             "type": "collection_view_page",
             "view_ids": [
               "31372a07-7ac7-8103-98bb-000ca2522c4b"
@@ -275,7 +275,7 @@
               }
             ],
             "created_time": 1772130839482,
-            "last_edited_time": 1797177370556,
+            "last_edited_time": 1797718275836,
             "parent_id": "29e72a07-7ac7-8030-8de1-e0c67b827815",
             "parent_table": "block",
             "alive": true,
@@ -789,7 +789,7 @@
         "value": {
           "value": {
             "id": "31372a07-7ac7-8103-98bb-000ca2522c4b",
-            "version": 815,
+            "version": 847,
             "type": "table",
             "format": {
               "property_filters": [
@@ -906,6 +906,22 @@
               "42e72a07-7ac7-80ba-b3a6-c0ea306e2aa0",
               "43572a07-7ac7-8067-ab50-caaf84169c3b",
               "43572a07-7ac7-80db-a00e-e00ed3054bdc",
+              "43b72a07-7ac7-8035-acf3-d84e20f0597c",
+              "43b72a07-7ac7-8098-9644-f8393681bae1",
+              "43b72a07-7ac7-801f-9507-f3e808b61266",
+              "43b72a07-7ac7-8026-b603-f7692728cbc7",
+              "43b72a07-7ac7-80ab-9660-cd4d29762bec",
+              "43b72a07-7ac7-802a-a029-f8684507cf89",
+              "43b72a07-7ac7-80bc-a592-d2d74bb104d5",
+              "43b72a07-7ac7-8037-9a06-f0ab21b46690",
+              "43b72a07-7ac7-8083-82bb-c4e50beb9a5b",
+              "43b72a07-7ac7-800e-b1db-dcba8f4cee4b",
+              "43b72a07-7ac7-80ca-8702-f5fc69488ea8",
+              "43b72a07-7ac7-8028-a905-e93f23e41a89",
+              "43b72a07-7ac7-804d-85ef-fa2c6d08d101",
+              "43b72a07-7ac7-801a-a695-f4e4cc0b3dac",
+              "43b72a07-7ac7-80dc-abf4-f088ec9dfc1a",
+              "43b72a07-7ac7-80ef-b8ae-ebc76bd90a0f",
               "43572a07-7ac7-80b8-8624-f9cff4cfd1a6",
               "43572a07-7ac7-8095-8bef-dc80ab8b003c",
               "43572a07-7ac7-8061-b6ef-e60b9d6bc345",
@@ -1336,7 +1352,7 @@
             ],
             "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
             "created_time": 1788106026083,
-            "last_edited_time": 1797177370556,
+            "last_edited_time": 1797718275836,
             "created_by_table": "notion_user",
             "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
             "nav_parent_table": "block",
