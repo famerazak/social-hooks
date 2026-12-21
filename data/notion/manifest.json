@@ -2,10 +2,10 @@
   "title": "IG Growth Club - Content Prompts",
   "description": "Welcome to your master list of IG content ideas (for Reels and Carousels). Each prompt is organized by Content Pillar with real examples to inspire you and help you create content with strategy and purpose.",
   "source_url": "https://workable-fedora-9e0.notion.site/31372a077ac78186b6fcfb89ffa02db8?v=31372a077ac7810398bb000ca2522c4b",
-  "retrieved_at": "2026-12-20T13:15:55.347375+00:00",
-  "current_query_count": 421,
-  "saved_view_reference_count": 489,
-  "exported_count": 421,
+  "retrieved_at": "2026-12-21T16:50:24.062563+00:00",
+  "current_query_count": 424,
+  "saved_view_reference_count": 492,
+  "exported_count": 424,
   "entries_with_body": 5,
   "missing_content_blocks": [],
   "request_errors": {},
@@ -81,27 +81,16 @@
   ],
   "scope": "Public database properties and accessible descendant blocks. External Instagram content and binary attachments are not downloaded. Raw endpoint responses preserve rich text and metadata.",
   "files": {
-    "prompts.json": "61145c74b2a30a241c9f3315f6abac37ecc60087c44a379ed282ceab057e5aa8",
-    "prompts.sqlite3": "b39fdfd74a7a5e3b40ebd1e55e7d4e3ade813ec32375d0b961ab062e5434de18",
-    "prompts.csv": "b1a4b2aa0b085878fb3ea33b26806ad7c72e68c488928a5de53fd9214936a9b9",
+    "prompts.json": "aa6baf1da8bf7362f7181b2a87e368ddff4bbd79d842402aacd006d8e220c243",
+    "prompts.sqlite3": "2891f844752ab824ee6df268e20b8a2c684280c353076078b6860d85b8e05078",
+    "prompts.csv": "677450ac5f5d9f6e61bc9d7610452255e5aa228ac342620aee8f2b82dbfadb51",
     "README.md": "e324810f0e29c37cce89fddf5e29cba2fe73154c08ae7cdc04de5d5d90630032"
   },
   "changes": {
     "added": [
-      "43b72a07-7ac7-800e-b1db-dcba8f4cee4b",
-      "43b72a07-7ac7-801a-a695-f4e4cc0b3dac",
-      "43b72a07-7ac7-801f-9507-f3e808b61266",
-      "43b72a07-7ac7-8026-b603-f7692728cbc7",
-      "43b72a07-7ac7-8028-a905-e93f23e41a89",
-      "43b72a07-7ac7-802a-a029-f8684507cf89",
-      "43b72a07-7ac7-8037-9a06-f0ab21b46690",
-      "43b72a07-7ac7-804d-85ef-fa2c6d08d101",
-      "43b72a07-7ac7-8083-82bb-c4e50beb9a5b",
-      "43b72a07-7ac7-8098-9644-f8393681bae1",
-      "43b72a07-7ac7-80bc-a592-d2d74bb104d5",
-      "43b72a07-7ac7-80ca-8702-f5fc69488ea8",
-      "43b72a07-7ac7-80dc-abf4-f088ec9dfc1a",
-      "43b72a07-7ac7-80ef-b8ae-ebc76bd90a0f"
+      "43c72a07-7ac7-8057-b521-f39774371962",
+      "43c72a07-7ac7-8097-93a8-fe18c22c8bf7",
+      "43c72a07-7ac7-80af-be05-dff513d703c0"
     ],
     "removed": [],
     "updated": []

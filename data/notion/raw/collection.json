@@ -14,6 +14,9 @@
           "43b72a07-7ac7-8098-9644-f8393681bae1",
           "43b72a07-7ac7-801f-9507-f3e808b61266",
           "43b72a07-7ac7-8026-b603-f7692728cbc7",
+          "43c72a07-7ac7-80af-be05-dff513d703c0",
+          "43c72a07-7ac7-8097-93a8-fe18c22c8bf7",
+          "43c72a07-7ac7-8057-b521-f39774371962",
           "43b72a07-7ac7-802a-a029-f8684507cf89",
           "43b72a07-7ac7-80bc-a592-d2d74bb104d5",
           "43b72a07-7ac7-8037-9a06-f0ab21b46690",
@@ -430,7 +433,7 @@
         "hasMore": false
       }
     },
-    "sizeHint": 421,
+    "sizeHint": 424,
     "rowCountStatus": "under"
   },
   "recordMap": {
@@ -1113,6 +1116,492 @@
                       "i": [
                         {
                           "t": "s"
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43c72a07-7ac7-80af-be05-dff513d703c0": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43c72a07-7ac7-80af-be05-dff513d703c0",
+            "version": 2539,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "Lessons I learned this year in my first year in business\n\nLessons I learned this year as a new mom of twins\n\nLessons I learned this year as a brand new content creator\n\nLessons I learned this year as a recovering people pleaser\n\nLessons I learned this year as a entrepreneur with ADHD"
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reels/DgBA6zmqsfr/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/DgBA6zmqsfr/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-28"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Feel"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This is the time of year that people love to reflect on the closing year, then turn their attention to the new year ahead.  It is smart to create content that connects with where you audience’s attention currently is. This hook could be adapted for a wide variety of niches, and could be a good carousel as well.  If creating a reel, I recommend pairing each lesson with video footage to tell the story and show your viewers more of your world.  I would also be more specific in your hook - see examples below.   "
+                ]
+              ],
+              "title": [
+                [
+                  "Lessons I’ve learned this year"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:42021cee-4767-4376-8637-719898593df4:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797787383250,
+            "last_edited_time": 1797787728258,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "42021cee-4767-4376-8637-719898593df4"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "ncl77jBVxtpuz7fgYVfzZA,\"start\",\"end\"",
+                "n": {
+                  "ncl77jBVxtpuz7fgYVfzZA,\"start\",\"end\"": {
+                    "s": {
+                      "x": "ncl77jBVxtpuz7fgYVfzZA",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "OeuQlQiwWqtv",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 9,
+                          "c": "Lessons I"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "OeuQlQiwWqtv",
+                            11
+                          ],
+                          "o": [
+                            "OeuQlQiwWqtv",
+                            9
+                          ],
+                          "l": 14,
+                          "c": "’ve learned th"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "OeuQlQiwWqtv",
+                            27
+                          ],
+                          "o": [
+                            "OeuQlQiwWqtv",
+                            24
+                          ],
+                          "l": 7,
+                          "c": "is year"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "OeuQlQiwWqtv",
+                            25
+                          ],
+                          "o": [
+                            "OeuQlQiwWqtv",
+                            24
+                          ],
+                          "l": -2
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "OeuQlQiwWqtv",
+                            10
+                          ],
+                          "o": [
+                            "OeuQlQiwWqtv",
+                            9
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43c72a07-7ac7-8097-93a8-fe18c22c8bf7": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43c72a07-7ac7-8097-93a8-fe18c22c8bf7",
+            "version": 1860,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "Beginner house plants that are nearly impossible to kill and too good not to share\n\nBudget-friendly summer wedding ideas that are too good not share\n\nTrader Joe’s dinners I make on repeat that are too good not to share\n\nDisney World tricks for toddler parents that are too good not to share\n\nKitchen renovation hacks that saved our budget and are too good not to share"
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://seeds.thissocialcottage.com/#/w/2026-12-21/p/finds-too-good-not-to-share",
+                  [
+                    [
+                      "a",
+                      "https://seeds.thissocialcottage.com/#/w/2026-12-21/p/finds-too-good-not-to-share"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-28"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Carousel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Learn"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Product-Sellers,Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This is a friend-to-friend recommendation where you are positioning yourself as someone who shares useful tips/products/hacks/shortcuts.  Share one idea per slide and ensure the image matches the message. Although this format is obvious for product sellers, it can absolutely be adapted to service-providers as well."
+                ]
+              ],
+              "title": [
+                [
+                  "__[niche specific] finds too good not share"
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:6a93f04f-2990-488e-b2b9-283ea58903c0:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797786636034,
+            "last_edited_time": 1797787155142,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "6a93f04f-2990-488e-b2b9-283ea58903c0"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "FG_pLVtm8CENsu_osmpOww,\"start\",\"end\"",
+                "n": {
+                  "FG_pLVtm8CENsu_osmpOww,\"start\",\"end\"": {
+                    "s": {
+                      "x": "FG_pLVtm8CENsu_osmpOww",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "OeuQlQiwWqtv",
+                            1
+                          ],
+                          "o": "start",
+                          "l": 43,
+                          "c": "__[niche specific] finds too good not share"
+                        },
+                        {
+                          "t": "e"
+                        }
+                      ],
+                      "l": ""
+                    },
+                    "c": []
+                  }
+                }
+              }
+            }
+          },
+          "role": "reader"
+        }
+      },
+      "43c72a07-7ac7-8057-b521-f39774371962": {
+        "spaceId": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+        "value": {
+          "value": {
+            "id": "43c72a07-7ac7-8057-b521-f39774371962",
+            "version": 2385,
+            "type": "page",
+            "properties": {
+              "BcI_": [
+                [
+                  "https://www.instagram.com/reels/Dgamvfgoi0x/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/Dgamvfgoi0x/"
+                    ]
+                  ]
+                ],
+                [
+                  " Here is another version of the original reel but much shorter. I wanted to share this one to give you a perfect example of finding an outlier that performs well, taking that message and reinventing a different version of it.  Smart!"
+                ]
+              ],
+              "LR:i": [
+                [
+                  "https://www.instagram.com/reels/DgLWhUJuImT/",
+                  [
+                    [
+                      "a",
+                      "https://www.instagram.com/reels/DgLWhUJuImT/"
+                    ]
+                  ]
+                ]
+              ],
+              "UPBc": [
+                [
+                  "‣",
+                  [
+                    [
+                      "d",
+                      {
+                        "type": "date",
+                        "start_date": "2026-12-28"
+                      }
+                    ]
+                  ]
+                ]
+              ],
+              "`RXF": [
+                [
+                  "Reel"
+                ]
+              ],
+              "c~M:": [
+                [
+                  "Feel"
+                ]
+              ],
+              "hJCm": [
+                [
+                  "Universal"
+                ]
+              ],
+              "jIbF": [
+                [
+                  "This is Welcome Home content where you are calling in your target audience by describing exactly who they are, so the right people think \"this is me.\" You can play this in many ways, but the key to this original is the contradiction. She is describing someone who's part one thing and part another, and doesn't fully fit with either group. The aim here is to define your target audience in such vivid color that they can’t help but see themselves in it.  \n\nThis is also community-building content because the message is,  there’s a whole bunch of us who are just the same.  And when that happens, content gets shared.  There are over 6K on this reel, and that is because one viewer sees themselves in it, and recognizes friends who would understand, and so sends it to them because there is a shared identity.   "
+                ]
+              ],
+              "title": [
+                [
+                  "For the ___ [target audience] who ___[does relatable things]…I feel like we’d get along."
+                ]
+              ]
+            },
+            "format": {
+              "social_media_image_preview_url": "attachment:93964ae8-127a-41e4-8966-47de5c86ec80:SocialMediaPreviewImage.png"
+            },
+            "created_time": 1797786104093,
+            "last_edited_time": 1797786526986,
+            "parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "parent_table": "collection",
+            "alive": true,
+            "file_ids": [
+              "13f4337a-978a-4e64-ba5a-ad0657ed8ae4",
+              "93964ae8-127a-41e4-8966-47de5c86ec80"
+            ],
+            "created_by_table": "notion_user",
+            "created_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "last_edited_by_table": "notion_user",
+            "last_edited_by_id": "293d872b-594c-8127-ad1d-0002c8296abd",
+            "space_id": "a5472a07-7ac7-81dd-aac0-000365fbcf27",
+            "crdt_format_version": 1,
+            "nav_parent_table": "collection",
+            "nav_parent_id": "31372a07-7ac7-81a2-a762-000b87e52b41",
+            "crdt_data": {
+              "title": {
+                "r": "_GLojHSX9Kkgl83WYDg0YA,\"start\",\"end\"",
+                "n": {
+                  "_GLojHSX9Kkgl83WYDg0YA,\"start\",\"end\"": {
+                    "s": {
+                      "x": "_GLojHSX9Kkgl83WYDg0YA",
+                      "i": [
+                        {
+                          "t": "s"
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "OeuQlQiwWqtv",
+                            69
+                          ],
+                          "o": "start",
+                          "l": 88,
+                          "c": "For the ___ [target audience] who ___[does relatable things]…I feel like we’d get along."
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "OeuQlQiwWqtv",
+                            1
+                          ],
+                          "o": "start",
+                          "l": -46
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "OeuQlQiwWqtv",
+                            49
+                          ],
+                          "o": [
+                            "OeuQlQiwWqtv",
+                            46
+                          ],
+                          "l": -6
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "OeuQlQiwWqtv",
+                            56
+                          ],
+                          "o": [
+                            "OeuQlQiwWqtv",
+                            54
+                          ],
+                          "l": -13
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "OeuQlQiwWqtv",
+                            55
+                          ],
+                          "o": [
+                            "OeuQlQiwWqtv",
+                            54
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "OeuQlQiwWqtv",
+                            48
+                          ],
+                          "o": [
+                            "OeuQlQiwWqtv",
+                            46
+                          ],
+                          "l": -1
+                        },
+                        {
+                          "t": "t",
+                          "i": [
+                            "OeuQlQiwWqtv",
+                            47
+                          ],
+                          "o": [
+                            "OeuQlQiwWqtv",
+                            46
+                          ],
+                          "l": -1
                         },
                         {
                           "t": "e"
@@ -76137,6 +76626,8 @@
     "31372a07-7ac7-8153-9c5d-c17eee17338d",
     "31372a07-7ac7-81f9-9674-f878ecbc3ff4",
     "31372a07-7ac7-81ff-91fd-c9cbd1e7e1fd",
+    "43c72a07-7ac7-80af-be05-dff513d703c0",
+    "43c72a07-7ac7-8057-b521-f39774371962",
     "43b72a07-7ac7-802a-a029-f8684507cf89",
     "43b72a07-7ac7-80bc-a592-d2d74bb104d5",
     "43b72a07-7ac7-8037-9a06-f0ab21b46690",
@@ -76377,6 +76868,7 @@
     "38772a07-7ac7-808d-ac5a-efc91d8449ca",
     "37f72a07-7ac7-8013-8642-e0798bc498ad",
     "37f72a07-7ac7-80d4-b407-c919b30efbd5",
+    "43c72a07-7ac7-8097-93a8-fe18c22c8bf7",
     "42072a07-7ac7-800d-baca-f48473bd6006",
     "37972a07-7ac7-800f-a67a-f0274896f1dc"
   ],
@@ -76394,5 +76886,5 @@
       "collectionQuerier"
     ]
   },
-  "lastUpdatedAtMs": 1797726735737
+  "lastUpdatedAtMs": 1797787728477
 }
