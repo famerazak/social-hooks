@@ -29,8 +29,22 @@ jobs:
           python-version: '3.12'
       - name: Verify refresh safeguards
         run: python -m unittest discover -s tests -v
-      - name: Retrieve and validate content
-        run: python scripts/refresh_notion.py
+      - name: Retrieve and validate content (bounded retry)
+        shell: bash
+        run: |
+          set -euo pipefail
+          for attempt in 1 2 3; do
+            echo "Notion refresh attempt ${attempt}/3"
+            if python scripts/refresh_notion.py; then
+              echo "Validated Notion snapshot on attempt ${attempt}"
+              exit 0
+            fi
+            if [ "$attempt" -eq 3 ]; then
+              echo "::error::Notion refresh failed after 3 attempts; previous snapshot preserved"
+              exit 1
+            fi
+            sleep $((attempt * 20))
+          done
       - name: Commit changed snapshot
         shell: bash
         run: |
