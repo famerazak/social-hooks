@@ -45,7 +45,7 @@ class RefreshTest(unittest.TestCase):
                     with sqlite3.connect(stage / 'prompts.sqlite3') as db:
                         db.execute('CREATE TABLE prompts (id TEXT)')
                         db.executemany('INSERT INTO prompts VALUES (?)', [(r['id'],) for r in rows])
-                    (stage / 'manifest.json').write_text('{"files": {}}')
+                    (stage / 'manifest.json').write_text('{"files": {}, "retrieved_at": "2026-12-27T22:00:00Z", "exported_count": 1, "request_errors": {}}')
 
                 with patch.object(refresh.import_notion, 'OUT', destination), patch.object(refresh.import_notion, 'RAW', destination / 'raw'), patch.object(refresh.import_notion, 'main', fetch), contextlib.redirect_stdout(io.StringIO()):
                     if outcome in ('failure', 'empty', 'all_blank'):
@@ -56,6 +56,11 @@ class RefreshTest(unittest.TestCase):
                 if outcome == 'changed':
                     self.assertEqual(json.loads(path.read_text())[0]['Content Prompt'], 'Updated')
                     self.assertEqual(json.loads((destination / 'manifest.json').read_text())['changes']['updated'], ['one'])
+                elif outcome == 'unchanged':
+                    self.assertEqual(path.read_bytes(), before)
+                    manifest = json.loads((destination / 'manifest.json').read_text())
+                    self.assertEqual(manifest['retrieved_at'], '2026-12-27T22:00:00Z')
+                    self.assertEqual(manifest['changes'], {'added': [], 'removed': [], 'updated': []})
                 elif outcome == 'blank_row':
                     self.assertEqual(len(json.loads(path.read_text())), 2)
                     self.assertEqual(json.loads((destination / 'manifest.json').read_text())['untitled_record_ids'], ['blank'])
