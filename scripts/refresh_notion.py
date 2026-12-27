@@ -42,7 +42,17 @@ def refresh():
         old = json.loads(previous.read_text()) if previous.exists() else []
         # Compare by ID: a reordered view alone does not require a new data snapshot.
         if {r['id']: r for r in old} == {r['id']: r for r in rows}:
-            print(f'No content changes: {len(rows)} entries. Existing exports retained.')
+            # Successful complete retrieval still counts as a fresh validation.
+            # Keep stable data bytes; advance only manifest retrieval metadata.
+            # Without this, daily successful unchanged runs eventually look stale.
+            manifest_path = staging / 'manifest.json'
+            manifest = json.loads(manifest_path.read_text())
+            manifest['changes'] = {'added': [], 'removed': [], 'updated': []}
+            manifest['untitled_record_ids'] = untitled_ids
+            if (destination / 'README.md').exists():
+                manifest['files']['README.md'] = hashlib.sha256((destination / 'README.md').read_bytes()).hexdigest()
+            (destination / 'manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2))
+            print(f'Validated unchanged snapshot: {len(rows)} entries. Refreshed manifest; stable content retained.')
             return
         old_by_id = {r['id']: r for r in old}
         new_by_id = {r['id']: r for r in rows}
